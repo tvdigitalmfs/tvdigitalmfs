@@ -1,35 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AmazonSat" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-type="live" type="live",Amazon Sat
+#EXTINF:-1 tvg-id="AmazonSat" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-type="live" type="live",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",Canal do Boi
+#EXTINF:-1 tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-#EXTINF:-1 tvg-id="COMBrasil" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-type="live" type="live",COM
+#EXTINF:-1 tvg-id="COMBrasil" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/GrjGwKM.png" tvg-type="live" type="live",COM
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
-#EXTINF:-1 tvg-id="CulturaFast" group-title="MFS | Abertos Nacionais" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" tvg-type="live" type="live",Cultura Fast
+#EXTINF:-1 tvg-id="CulturaFast" group-title="MFS | Canais Abertos" tvg-logo="https://eitv6.cdn.broadpeak.io/account351-i1438/channel/53/quadrada_-3-_pequeno-1723832301.png" tvg-type="live" type="live",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
-#EXTINF:-1 tvg-id="Loading" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/R0aflu1.png" tvg-type="live" type="live",Loading
+#EXTINF:-1 tvg-id="Loading" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/R0aflu1.png" tvg-type="live" type="live",Loading
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",RecordTV Sao Paulo
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" type="live",Rede
+#EXTINF:-1 tvg-id="RedeBrasil" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" type="live",Rede
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",Rede Familia
+#EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",Rede Familia
 http://186.219.52.187/rede_familia/index.m3u8
-#EXTINF:-1 tvg-id="RedeNGT" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/ZFN1R4B.png" tvg-type="live" type="live",Rede NGT
+#EXTINF:-1 tvg-id="RedeNGT" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/ZFN1R4B.png" tvg-type="live" type="live",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",Rede TV!
+#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",Rede TV!
 http://170.83.16.50/REDE_TV/index.m3u8
-#EXTINF:-1 tvg-id="SBTNacional" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-type="live" type="live",SBT Nacional
+#EXTINF:-1 tvg-id="SBTNacional" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/tc1ALuu.png" tvg-type="live" type="live",SBT Nacional
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",TV Brasil Oeste
+#EXTINF:-1 tvg-id="TVBrasilOeste.br@SD" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Brasil Oeste
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCâmara" group-title="MFS | Abertos Nacionais" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" type="live",TV Câmara
+#EXTINF:-1 tvg-id="TVCâmara" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/Sdou1Ab.png" tvg-type="live" type="live",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",TV Gazeta
+#EXTINF:-1 tvg-id="TVGazeta.br@SD" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Gazeta
 http://186.219.52.187/gazeta/index.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",TV Justica
+#EXTINF:-1 tvg-id="TVJustica.br@SD" tvg-logo="https://i.imgur.com/rOQKiMO.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Justica
 http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="MFS | Abertos Nacionais" tvg-type="live" type="live",TV Senado (Brazil)
+#EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Senado (Brazil)
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr" group-title="MFS | Notícias" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/euronews-logo-225x225.png" tvg-type="live" type="live",Euronews PT
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
@@ -47,67 +47,95 @@ https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="VEJA+TV" group-title="MFS | Notícias" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-type="live" type="live",VEJA+
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="RuntimeAcao.br" group-title="MFS | Filmes | Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Ação
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="MFS | Notícias" tvg-type="live" type="live",Pluto TV Record News
+https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pOUY2Uz.png" group-title="MFS | Notícias" tvg-type="live" type="live",BM&C News
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+#EXTINF:-1 tvg-id="RuntimeAcao.br" group-title="MFS | Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Ação
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552
-#EXTINF:-1 tvg-id="" group-title="MFS | Filmes | Ação" tvg-logo="https://d14z5zgripclfw.cloudfront.net/account351-i1091/archive/20/public/1666632642/urban_movies-1666632642.png" tvg-type="live" type="live",Urban Movies
+#EXTINF:-1 tvg-id="" group-title="MFS | Ação" tvg-logo="https://d14z5zgripclfw.cloudfront.net/account351-i1091/archive/20/public/1666632642/urban_movies-1666632642.png" tvg-type="live" type="live",Urban Movies
 http://200.194.238.229:8383/live/urbanmovies/playlist.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmesAcao.us@BR" group-title="MFS | Filmes | Ação" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Filmes Ação
+#EXTINF:-1 tvg-id="PlutoTVFilmesAcao.us@BR" group-title="MFS | Ação" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Filmes Ação
 https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmesdeLuta.us@BR" group-title="MFS | Filmes | Ação" tvg-logo="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png" tvg-type="live" type="live",Pluto TV Filmes de Luta
+#EXTINF:-1 tvg-id="PlutoTVFilmesdeLuta.us@BR" group-title="MFS | Ação" tvg-logo="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png" tvg-type="live" type="live",Pluto TV Filmes de Luta
 https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmesAventura.us@BR" group-title="MFS | Filmes | Aventura" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Filmes Aventura
+#EXTINF:-1 tvg-id="PlutoTVFilmesAventura.us@BR" group-title="MFS | Aventura" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Filmes Aventura
 https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
-#EXTINF:-1 tvg-id="RuntimeComedia.br" group-title="MFS | Filmes | Comédia" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Comédia
+#EXTINF:-1 tvg-id="RuntimeComedia.br" group-title="MFS | Comédia" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Comédia
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
-#EXTINF:-1 tvg-id="PlutoTVCineComedia.us@BR" group-title="MFS | Filmes | Comédia" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" tvg-type="live" type="live",Pluto TV Cine Comédia
+#EXTINF:-1 tvg-id="PlutoTVCineComedia.us@BR" group-title="MFS | Comédia" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" tvg-type="live" type="live",Pluto TV Cine Comédia
 https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineCrime.us@BR" group-title="MFS | Filmes | Crime" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Crime
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png" group-title="MFS | Comédia" tvg-type="live" type="live",Pluto TV Cine Comédia Romântica
+https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineCrime.us@BR" group-title="MFS | Crime" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Crime
 https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineDrama.us@BR" group-title="MFS | Filmes | Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Drama
+#EXTINF:-1 tvg-id="PlutoTVCineDrama.us@BR" group-title="MFS | Drama" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Drama
 https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineFamilia.us@BR" group-title="MFS | Filmes | Família" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png" tvg-type="live" type="live",Pluto TV Cine Família
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png" group-title="MFS | Drama" tvg-type="live" type="live",Pluto TV Cine Inspiração
+https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineFamilia.us@BR" group-title="MFS | Família" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png" tvg-type="live" type="live",Pluto TV Cine Família
 https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
-#EXTINF:-1 tvg-id="PlutoTVBangBang.us@BR" group-title="MFS | Filmes | Faroeste" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Bang Bang
+#EXTINF:-1 tvg-id="PlutoTVBangBang.us@BR" group-title="MFS | Faroeste" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Bang Bang
 https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFiccaoCientifica.us@BR" group-title="MFS | Filmes | Ficção" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Ficção Científica
+#EXTINF:-1 tvg-id="PlutoTVFiccaoCientifica.us@BR" group-title="MFS | Ficção" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Ficção Científica
 https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
-#EXTINF:-1 tvg-id="MyTimeMovieNetwork" group-title="MFS | Filmes | Romance" tvg-logo="https://i.imgur.com/aiGQtzI.png" tvg-type="live" type="live",MyTime
+#EXTINF:-1 tvg-id="MyTimeMovieNetwork" group-title="MFS | Romance" tvg-logo="https://i.imgur.com/aiGQtzI.png" tvg-type="live" type="live",MyTime
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RuntimeRomance.br" group-title="MFS | Filmes | Romance" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Romance
+#EXTINF:-1 tvg-id="RuntimeRomance.br" group-title="MFS | Romance" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
-#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" group-title="MFS | Filmes | Terror" tvg-logo="https://i.imgur.com/Pvid2iH.png" tvg-type="live" type="live",Adrenalina Pura TV
+#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" group-title="MFS | Terror" tvg-logo="https://i.imgur.com/Pvid2iH.png" tvg-type="live" type="live",Adrenalina Pura TV
 https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
-#EXTINF:-1 tvg-id="CineTerror.us@BR" group-title="MFS | Filmes | Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-type="live" type="live",Cine Terror
+#EXTINF:-1 tvg-id="CineTerror.us@BR" group-title="MFS | Terror" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" tvg-type="live" type="live",Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
-#EXTINF:-1 tvg-id="ClassiqueTV" group-title="MFS | Filmes | Clássicos" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-type="live" type="live",Classique
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="MFS | Terror" tvg-type="live" type="live",Pluto TV Terror Trash
+https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-id="ClassiqueTV" group-title="MFS | Clássicos" tvg-logo="https://i.imgur.com/rHxcraT.png" tvg-type="live" type="live",Classique
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-id="TCM10HD1080p" group-title="MFS | Filmes | Clássicos" tvg-type="live" type="live",TCM 10
+#EXTINF:-1 tvg-id="TCM10HD1080p" group-title="MFS | Clássicos" tvg-type="live" type="live",TCM 10
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" group-title="MFS | Filmes | Clássicos" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" tvg-type="live" type="live",Pluto TV Cine Clássicos
+#EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" group-title="MFS | Clássicos" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" tvg-type="live" type="live",Pluto TV Cine Clássicos
 https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
-#EXTINF:-1 tvg-id="PlutoTVFilmesNacionais.us@BR" group-title="MFS | Filmes | Nacionais" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png" tvg-type="live" type="live",Pluto TV Filmes Nacionais
+#EXTINF:-1 tvg-id="PlutoTVFilmesNacionais.us@BR" group-title="MFS | Nacionais" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png" tvg-type="live" type="live",Pluto TV Filmes Nacionais
 https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
-#EXTINF:-1 tvg-id="CinemaxHits.us@East" group-title="MFS | Filmes | Sucessos" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" tvg-type="live" type="live",Cinemax Hits
+#EXTINF:-1 tvg-id="CinemaxHits.us@East" group-title="MFS | Sucessos" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" tvg-type="live" type="live",Cinemax Hits
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-#EXTINF:-1 tvg-id="PlutoTVCineSucessos.us@BR" group-title="MFS | Filmes | Sucessos" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Sucessos
+#EXTINF:-1 tvg-id="PlutoTVCineSucessos.us@BR" group-title="MFS | Sucessos" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Sucessos
 https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
-#EXTINF:-1 tvg-id="GospelMovieTV.br@SD" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="MFS | Filmes | Gospel" tvg-type="live" type="live",Gospel Movie
+#EXTINF:-1 tvg-id="GospelMovieTV.br@SD" tvg-logo="https://i.imgur.com/cQN3nWt.png" group-title="MFS | Gospel" tvg-type="live" type="live",Gospel Movie
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
-#EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-logo="https://i.imgur.com/CZViCwB.jpg" group-title="MFS | Filmes | Gospel" tvg-type="live" type="live",Kuriakos Cine
+#EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-logo="https://i.imgur.com/CZViCwB.jpg" group-title="MFS | Gospel" tvg-type="live" type="live",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AWTV" group-title="MFS | Filmes | Geral" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-type="live" type="live",AWTV
+#EXTINF:-1 tvg-id="AngelTV.in@Portuguese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="MFS | Gospel" tvg-type="live" type="live",Angel TV Portuguese
+https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
+#EXTINF:-1 tvg-id="NovoTempo.br@SD" tvg-logo="" group-title="MFS | Gospel" tvg-type="live" type="live",Novo Tempo
+http://186.219.52.187/novo_tempo/index.m3u8
+#EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" group-title="MFS | Gospel" tvg-type="live" type="live",Rede Gospel
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" group-title="MFS | Gospel" tvg-type="live" type="live",Rede Seculo 21
+http://186.219.52.187/seculo21/index.m3u8
+#EXTINF:-1 tvg-id="RITTV1080p" group-title="MFS | Gospel" tvg-type="live" type="live",RIT
+https://acesso.ecast.site:3648/live/ritlive.m3u8
+#EXTINF:-1 tvg-id="TVAparecida" group-title="MFS | Gospel" tvg-logo="https://i.imgur.com/kxrja0X.png" tvg-type="live" type="live",TV Aparecida
+https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Cancao Nova
+http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Evangelizar
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
+#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Pai Eterno
+http://186.219.52.187/pai_eterno/index.m3u8
+#EXTINF:-1 tvg-id="AWTV" group-title="MFS | Geral" tvg-logo="https://i.imgur.com/2tdMyef.png" tvg-type="live" type="live",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="MFS | Filmes | Geral" tvg-type="live" type="live",Canal FDR
+#EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="MFS | Geral" tvg-type="live" type="live",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="CINDIETV" group-title="MFS | Filmes | Geral" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" tvg-type="live" type="live",CINDIE
+#EXTINF:-1 tvg-id="CINDIETV" group-title="MFS | Geral" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" tvg-type="live" type="live",CINDIE
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-#EXTINF:-1 tvg-id="CineSony.us@SD" group-title="MFS | Filmes | Geral" tvg-logo="https://i.imgur.com/bZWoDTg.png" tvg-type="live" type="live",Cine Sony
+#EXTINF:-1 tvg-id="CineSony.us@SD" group-title="MFS | Geral" tvg-logo="https://i.imgur.com/bZWoDTg.png" tvg-type="live" type="live",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="Runtime.br" group-title="MFS | Filmes | Geral" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Geral
+#EXTINF:-1 tvg-id="Runtime.br" group-title="MFS | Geral" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Geral
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
-#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="MFS | Filmes | Geral" tvg-type="live" type="live",Sony Channel (Brazil)
+#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="MFS | Geral" tvg-type="live" type="live",Sony Channel (Brazil)
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" group-title="MFS | Filmes | Geral" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Netmovies
+#EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Netmovies
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 #EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil" tvg-logo="https://i.imgur.com/mZnH8ep.png" group-title="MFS | Infantil" tvg-type="live" type="live",DreamWorks Channel Latin America Brazil
 https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
@@ -143,24 +171,32 @@ https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
 #EXTINF:-1 tvg-id="TurmadaMonica.us@Brazil" group-title="MFS | Infantil" tvg-logo="https://i.imgur.com/nrvPPrW.png" tvg-type="live" type="live",Turma da Mônica
 https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Portuguese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="MFS | Gospel" tvg-type="live" type="live",Angel TV Portuguese
-https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NovoTempo.br@SD" tvg-logo="" group-title="MFS | Gospel" tvg-type="live" type="live",Novo Tempo
-http://186.219.52.187/novo_tempo/index.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" tvg-logo="https://i.imgur.com/mttSwgO.png" group-title="MFS | Gospel" tvg-type="live" type="live",Rede Gospel
-https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeSeculo21.br@SD" tvg-logo="" group-title="MFS | Gospel" tvg-type="live" type="live",Rede Seculo 21
-http://186.219.52.187/seculo21/index.m3u8
-#EXTINF:-1 tvg-id="RITTV1080p" group-title="MFS | Gospel" tvg-type="live" type="live",RIT
-https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-id="TVAparecida" group-title="MFS | Gospel" tvg-logo="https://i.imgur.com/kxrja0X.png" tvg-type="live" type="live",TV Aparecida
-https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Cancao Nova
-http://170.83.16.50/CANCAO_NOVA/index.m3u8
-#EXTINF:-1 tvg-id="TVEvangelizar.br@SD" tvg-logo="https://i.imgur.com/IrYR7Kp.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Evangelizar
-http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" tvg-logo="https://i.imgur.com/iuoXchN.png" group-title="MFS | Gospel" tvg-type="live" type="live",TV Pai Eterno
-http://186.219.52.187/pai_eterno/index.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png" group-title="MFS | Infantil" tvg-type="live" type="live",Nickelodeon Clássico
+https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Nickelodeon Teen
+https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Desenhos Clássicos
+https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Kids Club
+https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Anime Ação
+https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Negócio Fechado
+https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Cozinha
+https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FPy4zF4.png" group-title="MFS | Variedades" tvg-type="live" type="live",Tastemade Brasil
+https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Canal UOL
+https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="MFS | Variedades" tvg-type="live" type="live",MTV Pluto TV
+https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Comedy Central Pluto TV
+https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png" group-title="MFS | Variedades" tvg-type="live" type="live",BET Pluto TV
+https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wztO3GM.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Retro
+https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br@SD" tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="MFS | Música" tvg-type="live" type="live",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="MFS | Música" tvg-type="live" type="live",MCM Top (France)
@@ -187,6 +223,8 @@ https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_r
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.br" group-title="MFS | Esportes" tvg-type="live" type="live",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-logo="" group-title="MFS | Esportes" tvg-type="live" type="live",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",CGTN Documentary
@@ -233,10 +271,30 @@ https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Brazil" group-title="MFS | Natureza e Viagem" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-type="live" type="live",The Pet Collective
 https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV História
+https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Natureza
+https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Mistérios
+https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Turbo
+https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1732044921019.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Vida Real
+https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Viagens
+https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Policial
+https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
 #EXTINF:-1 tvg-name="As Viagens de Gulliver (1939)" tvg-logo="https://archive.org/services/img/gullivers_travels1939" group-title="MFS | Filmes | Animação" tvg-type="movies",As Viagens de Gulliver (1939)
 https://archive.org/download/gullivers_travels1939/gullivers_travels1939.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Hoppity Vai à Cidade (1941)" tvg-logo="https://archive.org/services/img/mr.-bug-goes-to-town-1941" group-title="MFS | Filmes | Animação" tvg-type="movies",Hoppity Vai à Cidade (1941)
 https://archive.org/download/mr.-bug-goes-to-town-1941/Mr.%20Bug%20Goes%20to%20Town%20%281941%29.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Big Buck Bunny (2008)" tvg-logo="https://archive.org/services/img/big_buck_bunny_1080p_stereo" group-title="MFS | Filmes | Animação" tvg-type="movies",Big Buck Bunny (2008)
+https://archive.org/download/big_buck_bunny_1080p_stereo/big_buck_bunny_1080p_stereo.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Hero (2018)" tvg-logo="https://archive.org/services/img/hero_20260106" group-title="MFS | Filmes | Animação" tvg-type="movies",Hero (2018)
+https://archive.org/download/hero_20260106/hero.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Charge (2022)" tvg-logo="https://archive.org/services/img/charge-blender-open-movie-1608p" group-title="MFS | Filmes | Animação" tvg-type="movies",Charge (2022)
+https://archive.org/download/charge-blender-open-movie-1608p/Charge%20-%20Blender%20Open%20Movie%201608p.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="A Marca do Zorro (1920)" tvg-logo="https://archive.org/services/img/vidzo" group-title="MFS | Filmes | Aventura" tvg-type="movies",A Marca do Zorro (1920)
 https://archive.org/download/vidzo/The-Mark-of-Zorro-v2.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Zaroff, o Caçador de Vidas (1932)" tvg-logo="https://archive.org/services/img/TheMostDangerousGame" group-title="MFS | Filmes | Aventura" tvg-type="movies",Zaroff, o Caçador de Vidas (1932)
@@ -257,6 +315,8 @@ https://archive.org/download/TheScarletPimpernel/TheScarletPimpernel.mp4#/movie/
 https://archive.org/download/RobinHood1922_201406/Robin-Hood-v2.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Velozes e Furiosos (1955) (1955)" tvg-logo="https://archive.org/services/img/TheFastandtheFuriousJohnIreland1954goofyrip" group-title="MFS | Filmes | Ação" tvg-type="movies",Velozes e Furiosos (1955) (1955)
 https://archive.org/download/TheFastandtheFuriousJohnIreland1954goofyrip/TheFastandtheFuriousJohnIreland1954goofyrip.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Agent 327: Operation Barbershop (2017)" tvg-logo="https://archive.org/services/img/agent-327-operation-barbershop" group-title="MFS | Filmes | Ação" tvg-type="movies",Agent 327: Operation Barbershop (2017)
+https://archive.org/download/agent-327-operation-barbershop/Agent%20327%20Operation%20Barbershop.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Adorável Vagabundo (1941)" tvg-logo="https://archive.org/services/img/meet_john_doe" group-title="MFS | Filmes | Clássicos" tvg-type="movies",Adorável Vagabundo (1941)
 https://archive.org/download/meet_john_doe/meet_john_doe.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Nasce uma Estrela (1937)" tvg-logo="https://archive.org/services/img/a-star-is-born-1937-classic-hollywood-romance-with-subtitles-uaif-yik-du-6-i" group-title="MFS | Filmes | Clássicos" tvg-type="movies",Nasce uma Estrela (1937)
@@ -295,6 +355,8 @@ https://archive.org/download/silent-seven-chances/Seven%20Chances.mp4#/movie/fil
 https://archive.org/download/MyMovie_20190318/My%20Movie.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Um Casal do Barulho (1937)" tvg-logo="https://archive.org/services/img/topper-1937_202505" group-title="MFS | Filmes | Comédia" tvg-type="movies",Um Casal do Barulho (1937)
 https://archive.org/download/topper-1937_202505/Topper%20%281937%29.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Wing It! (2023)" tvg-logo="https://archive.org/services/img/wing_it" group-title="MFS | Filmes | Comédia" tvg-type="movies",Wing It! (2023)
+https://archive.org/download/wing_it/wing_it.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="A Princesinha (1939)" tvg-logo="https://archive.org/services/img/TheLittlePrincess1939" group-title="MFS | Filmes | Drama" tvg-type="movies",A Princesinha (1939)
 https://archive.org/download/TheLittlePrincess1939/TheLittlePrincess1939.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Adeus às Armas (1932)" tvg-logo="https://archive.org/services/img/AFarewllToArms720p1932" group-title="MFS | Filmes | Drama" tvg-type="movies",Adeus às Armas (1932)
@@ -313,8 +375,14 @@ https://archive.org/download/The_Hunchback_of_Notre_Dame/The_Hunchback_of_Notre_
 https://archive.org/download/the-man-who-laughs-1928_202404/THE%20MAN%20WHO%20LAUGHS%20%281928%29.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Serenata Prateada (1941)" tvg-logo="https://archive.org/services/img/penny_serenade" group-title="MFS | Filmes | Drama" tvg-type="movies",Serenata Prateada (1941)
 https://archive.org/download/penny_serenade/penny_serenade.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Valkaama (2010)" tvg-logo="https://archive.org/services/img/valkaama" group-title="MFS | Filmes | Drama" tvg-type="movies",Valkaama (2010)
+https://archive.org/download/valkaama/Valkaama_720p.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Fausto (1926)" tvg-logo="https://archive.org/services/img/Faust1926_201808" group-title="MFS | Filmes | Fantasia" tvg-type="movies",Fausto (1926)
 https://archive.org/download/Faust1926_201808/Faust%20%281926%29.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Sintel (2010)" tvg-logo="https://archive.org/services/img/satplus-sintel" group-title="MFS | Filmes | Fantasia" tvg-type="movies",Sintel (2010)
+https://archive.org/download/satplus-sintel/Sintel.2010.1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Spring (2019)" tvg-logo="https://archive.org/services/img/spring_blenderopenmovie" group-title="MFS | Filmes | Fantasia" tvg-type="movies",Spring (2019)
+https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="A Face Oculta (1961)" tvg-logo="https://archive.org/services/img/oneeyedjacks1961_202001" group-title="MFS | Filmes | Faroeste" tvg-type="movies",A Face Oculta (1961)
 https://archive.org/download/oneeyedjacks1961_202001/One-Eyed-Jacks-1961.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Estrada de Santa Fé (1940)" tvg-logo="https://archive.org/services/img/Santa_Fe_Trail_movie" group-title="MFS | Filmes | Faroeste" tvg-type="movies",Estrada de Santa Fé (1940)
@@ -339,12 +407,18 @@ https://archive.org/download/robot-monster-1953/Robot%20Monster%20%281953%29.mp4
 https://archive.org/download/SantaClausConquerstheMartians1964/SantaClausConquerstheMartians1964.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Plano 9 do Espaço Sideral (1959)" tvg-logo="https://archive.org/services/img/774-plan-9-from-outer-space" group-title="MFS | Filmes | Ficção" tvg-type="movies",Plano 9 do Espaço Sideral (1959)
 https://archive.org/download/774-plan-9-from-outer-space/774-Plan9FromOuterSpace.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Tears of Steel (2012)" tvg-logo="https://archive.org/services/img/TearsOfSteel_esp" group-title="MFS | Filmes | Ficção" tvg-type="movies",Tears of Steel (2012)
+https://archive.org/download/TearsOfSteel_esp/Tears_of_steel.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Cosmos Laundromat (2015)" tvg-logo="https://archive.org/services/img/cosmos-laundromat-first-cycle" group-title="MFS | Filmes | Ficção" tvg-type="movies",Cosmos Laundromat (2015)
+https://archive.org/download/cosmos-laundromat-first-cycle/Cosmos%20Laundromat%20-%20First%20Cycle.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Asas (1927)" tvg-logo="https://archive.org/services/img/wings-1927" group-title="MFS | Filmes | Guerra" tvg-type="movies",Asas (1927)
 https://archive.org/download/wings-1927/Wings%20%281927%29.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Núpcias Reais (1951)" tvg-logo="https://archive.org/services/img/royalwedding1951film" group-title="MFS | Filmes | Musical" tvg-type="movies",Núpcias Reais (1951)
 https://archive.org/download/royalwedding1951film/royal%20wedding%20%281951%20%20film%29.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Quando as Nuvens Passam (1946)" tvg-logo="https://archive.org/services/img/till_the_clouds_roll_by" group-title="MFS | Filmes | Musical" tvg-type="movies",Quando as Nuvens Passam (1946)
 https://archive.org/download/till_the_clouds_roll_by/till_the_clouds_roll_by.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Sita Sings the Blues (2008)" tvg-logo="https://archive.org/services/img/sita-sings-the-blues_202403" group-title="MFS | Filmes | Musical" tvg-type="movies",Sita Sings the Blues (2008)
+https://archive.org/download/sita-sings-the-blues_202403/SSTB_1080_FINAL_2009_02.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Areia Movediça (1950)" tvg-logo="https://archive.org/services/img/Quicksand_clear" group-title="MFS | Filmes | Noir" tvg-type="movies",Areia Movediça (1950)
 https://archive.org/download/Quicksand_clear/Quicksand.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Impacto (1949)" tvg-logo="https://archive.org/services/img/impact" group-title="MFS | Filmes | Noir" tvg-type="movies",Impacto (1949)
@@ -411,58 +485,10 @@ https://archive.org/download/DrJekyllandMrHyde/DrJekyllandMrHyde_512kb.mp4#/movi
 https://archive.org/download/mystery-of-the-wax-museum-scored-rendered-b/Mystery%20of%20the%20Wax%20Museum%20-%20scored%20RENDERED%20B.mp4#/movie/filme.mp4
 #EXTINF:-1 tvg-name="Zumbi Branco (1932)" tvg-logo="https://archive.org/services/img/white_zombie" group-title="MFS | Filmes | Terror" tvg-type="movies",Zumbi Branco (1932)
 https://archive.org/download/white_zombie/white_zombie.mp4#/movie/filme.mp4
-#EXTINF:-1 tvg-name="1001 Noites" tvg-id="1001Noites.br@SD" tvg-logo="https://i.imgur.com/dWA9y2J.png" group-title="MFS | Séries | Novelas" tvg-type="tvshows",1001 Noites
-https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="A Terra Prometida" tvg-id="BR30002677" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR30002677_20250528T010250SQUARE.png" group-title="MFS | Séries | Novelas" tvg-type="tvshows",A Terra Prometida
-https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Samsung/ATerraPrometida_BR/ATerraPrometida.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Malhação Fast" group-title="MFS | Séries | Novelas" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/61/MalhacaoFast_2024.png" tvg-type="tvshows",Malhação Fast
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/576p-vtt/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Os Dez Mandamentos" tvg-id="OsDezMandamentos" group-title="MFS | Séries | Novelas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC2200010BW_20250528T010139SQUARE.png" tvg-type="tvshows",Os Dez Mandamentos
-https://cc-38amk5g6kmcpo.akamaized.net/Os_Dez_Mandamentos.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Sony One Emoções" tvg-id="" group-title="MFS | Séries | Novelas" tvg-logo="https://play-lh.googleusercontent.com/7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-=w0" tvg-type="tvshows",Sony One Emoções
-https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="TVI Ficcao" tvg-id="TVIFiccao.pt@SD" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png" group-title="MFS | Séries | Novelas" tvg-type="tvshows",TVI Ficcao
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Novelas" tvg-id="PlutoTVNovelas.us@BR" group-title="MFS | Séries | Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Novelas
-https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="tvshows",Crime
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864#/series/canal.m3u8
-#EXTINF:-1 tvg-name="NCIS" tvg-id="NCIS.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" tvg-type="tvshows",NCIS
-https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Numbers" tvg-id="Numbers.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png" tvg-type="tvshows",Numbers
-https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Criminais" tvg-id="PlutoTVSeriesCriminais.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Séries Criminais
-https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Espanto" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="tvshows",Espanto
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865#/series/canal.m3u8
-#EXTINF:-1 tvg-name="The Walking Dead" tvg-id="" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/colorLogoPNG.png" tvg-type="tvshows",The Walking Dead
-https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg01822-amcnetworkslatinamericallcfast-thewalkingdeadbyamcbr-lgbr/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Jornada nas Estrelas: A Nova Geração" tvg-id="JornadanasEstrelasANovaGeracao.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png" tvg-type="tvshows",Jornada nas Estrelas: A Nova Geração
-https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Jornada nas Estrelas: Deep Space Nine" tvg-id="JornadanasEstrelasDeepSpaceNine.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoPNG_1766066526851.png" tvg-type="tvshows",Jornada nas Estrelas: Deep Space Nine
-https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Sci-Fi" tvg-id="PlutoTVSeriesSciFi.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Séries Sci-Fi
-https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="iCarly" tvg-id="iCarly.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" tvg-type="tvshows",iCarly
-https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Comédia" tvg-id="PlutoTVSeriesComedia.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Séries Comédia
-https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="South Park: Coleção Cartman" tvg-id="SouthParkColecaoCartman.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png" tvg-type="tvshows",South Park: Coleção Cartman
-https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Lifetime" tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="MFS | Séries | Drama" tvg-type="tvshows",Lifetime
-http://170.83.16.50/LIFETIME/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Drama" tvg-id="PlutoTVSeriesDrama.us@BR" group-title="MFS | Séries | Drama" tvg-logo="https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Séries Drama
-https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Ação" tvg-id="PlutoTVSeriesAcao.us@BR" group-title="MFS | Séries | Ação" tvg-logo="https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png" tvg-type="tvshows",Pluto TV Séries Ação
+#EXTINF:-1 tvg-name="Sprite Fright (2021)" tvg-logo="https://archive.org/services/img/sprite-fright" group-title="MFS | Filmes | Terror" tvg-type="movies",Sprite Fright (2021)
+https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Pluto TV Séries Ação" tvg-id="PlutoTVSeriesAcao.us@BR" group-title="MFS | Séries | Ação" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab1da51cb80008bfb5f4%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Ação
 https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="tvshows",Família
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589#/series/canal.m3u8
-#EXTINF:-1 tvg-name="A&E" tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="MFS | Séries | Variedades" tvg-type="tvshows",A&E
-http://170.83.16.50/AeE/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="TV Series" tvg-id="TVSeries.br@SD" tvg-logo="https://i.imgur.com/Ff5mj0o.png" group-title="MFS | Séries | Variedades" tvg-type="tvshows",TV Series
-https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MasterChef" tvg-id="MasterChef.us@Brazil" group-title="MFS | Séries | Variedades" tvg-logo="https://i.imgur.com/lOuySbz.png" tvg-type="tvshows",MasterChef
-https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Bonanza S01E01 - Episódio Piloto (1959)" tvg-logo="https://archive.org/services/img/BonanzaS01e01ARoseForLotta" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E01 - Episódio Piloto (1959)
 https://archive.org/download/BonanzaS01e01ARoseForLotta/Bonanza_s01e01_-_A_Rose_for_Lotta.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Bonanza S01E19 - The Gunmen (1960)" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E19 - The Gunmen (1960)
@@ -527,63 +553,65 @@ https://archive.org/download/S1E4THEDARKROOM/S1E4%20-%20THE%20DARK%20ROOM.mp4#/s
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e05%20-%2012%20Hours%20to%20Live.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Um Passo Além S01E07 - The Dream (1959)" tvg-logo="https://archive.org/services/img/one-step-beyond-season-1-1959" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S01E07 - The Dream (1959)
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e07%20-%20The%20Dream.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="MFS | Notícias" tvg-type="live" type="live",Pluto TV Record News
-https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pOUY2Uz.png" group-title="MFS | Notícias" tvg-type="live" type="live",BM&C News
-https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV História
-https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Natureza
-https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Mistérios
-https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Turbo
-https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1732044921019.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Vida Real
-https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Viagens
-https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Policial
-https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Negócio Fechado
-https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Cozinha
-https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FPy4zF4.png" group-title="MFS | Variedades" tvg-type="live" type="live",Tastemade Brasil
-https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Canal UOL
-https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="MFS | Variedades" tvg-type="live" type="live",MTV Pluto TV
-https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="MFS | Variedades" tvg-type="live" type="live",Comedy Central Pluto TV
-https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png" group-title="MFS | Variedades" tvg-type="live" type="live",BET Pluto TV
-https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wztO3GM.png" group-title="MFS | Variedades" tvg-type="live" type="live",Pluto TV Retro
-https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
-#EXTINF:-1 tvg-logo="" group-title="MFS | Esportes" tvg-type="live" type="live",Pluto TV Esportes
-https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
-#EXTINF:-1 tvg-name="MTV Are you the One?" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Are you the One?
-https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MTV Com o Ex" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Com o Ex
-https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MTV Dating" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1750686926779.png" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Dating
-https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Novelescas" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Pluto TV Séries Novelescas
+#EXTINF:-1 tvg-name="iCarly" tvg-id="iCarly.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F620ff46e0a576e0007dc2f89%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",iCarly
+https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Comédia" tvg-id="PlutoTVSeriesComedia.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F655e5bc94261ca000810cb17%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Comédia
+https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="South Park: Coleção Cartman" tvg-id="SouthParkColecaoCartman.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65df71008b24c80008f04281%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",South Park: Coleção Cartman
+https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Crime" tvg-type="tvshows",Crime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864#/series/canal.m3u8
+#EXTINF:-1 tvg-name="NCIS" tvg-id="NCIS.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63eb9fdda995710008991c54%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",NCIS
+https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Numbers" tvg-id="Numbers.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F67f960c5441853fe50e7afc1%2FcolorLogoPNG_1747430170532.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Numbers
+https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Criminais" tvg-id="PlutoTVSeriesCriminais.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab5cdc7a760008745008%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Criminais
+https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Lifetime" tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9c%2FLogo_Lifetime_2020.svg%2F960px-Logo_Lifetime_2020.svg.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Drama" tvg-type="tvshows",Lifetime
+http://170.83.16.50/LIFETIME/index.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Drama" tvg-id="PlutoTVSeriesDrama.us@BR" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65f060d84e01740008d7421f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Drama
+https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Fam%C3%ADlia" tvg-type="tvshows",Família
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Espanto" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Espanto" tvg-type="tvshows",Espanto
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865#/series/canal.m3u8
+#EXTINF:-1 tvg-name="The Walking Dead" tvg-id="" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F678aa104680721c77c506746%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",The Walking Dead
+https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg01822-amcnetworkslatinamericallcfast-thewalkingdeadbyamcbr-lgbr/playlist.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Jornada nas Estrelas: A Nova Geração" tvg-id="JornadanasEstrelasANovaGeracao.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69162ad79505d0f3b1ebf07d%2FcolorLogoPNG_1766066212478.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Jornada nas Estrelas: A Nova Geração
+https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Jornada nas Estrelas: Deep Space Nine" tvg-id="JornadanasEstrelasDeepSpaceNine.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69162af591700f4c4c135c95%2FcolorLogoPNG_1766066526851.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Jornada nas Estrelas: Deep Space Nine
+https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Sci-Fi" tvg-id="PlutoTVSeriesSciFi.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63d2ba2f60bc8f0008981a0e%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Sci-Fi
+https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="1001 Noites" tvg-id="1001Noites.br@SD" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FdWA9y2J.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",1001 Noites
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="A Terra Prometida" tvg-id="BR30002677" tvg-logo="https://images.weserv.nl/?url=tvpnlogopus.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FBR30002677_20250528T010250SQUARE.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",A Terra Prometida
+https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Samsung/ATerraPrometida_BR/ATerraPrometida.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Malhação Fast" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=static.wikia.nocookie.net%2Flogopedia%2Fimages%2F6%2F61%2FMalhacaoFast_2024.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Malhação Fast
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/576p-vtt/index.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Os Dez Mandamentos" tvg-id="OsDezMandamentos" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopus.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FBRBC2200010BW_20250528T010139SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Os Dez Mandamentos
+https://cc-38amk5g6kmcpo.akamaized.net/Os_Dez_Mandamentos.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Sony One Emoções" tvg-id="" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=play-lh.googleusercontent.com%2F7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-%3Dw0&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Sony One Emoções
+https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="TVI Ficcao" tvg-id="TVIFiccao.pt@SD" tvg-logo="https://images.weserv.nl/?url=cdn.iol.pt%2Fimg%2Flogostvi%2Fbranco%2Ftvificcao.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",TVI Ficcao
+https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Novelas" tvg-id="PlutoTVNovelas.us@BR" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f512365abe1f50007d3ff56%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Novelas
+https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Novelescas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F691627e4a29a6123e400b3e0%2FcolorLogoPNG_1764878235665.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Pluto TV Séries Novelescas
 https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f12151794c1800007a8ae63/colorLogoPNG_1750157164414.png" group-title="MFS | Infantil" tvg-type="live" type="live",Nickelodeon Clássico
-https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Nickelodeon Teen
-https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Desenhos Clássicos
-https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Kids Club
-https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png" group-title="MFS | Infantil" tvg-type="live" type="live",Pluto TV Anime Ação
-https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png" group-title="MFS | Filmes | Drama" tvg-type="live" type="live",Pluto TV Cine Inspiração
-https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="MFS | Filmes | Terror" tvg-type="live" type="live",Pluto TV Terror Trash
-https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png" group-title="MFS | Filmes | Comédia" tvg-type="live" type="live",Pluto TV Cine Comédia Romântica
-https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+#EXTINF:-1 tvg-name="A&E" tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdf%2FA%2526E_Network_logo.svg%2F960px-A%2526E_Network_logo.svg.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",A&E
+http://170.83.16.50/AeE/index.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="TV Series" tvg-id="TVSeries.br@SD" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FFf5mj0o.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",TV Series
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="MasterChef" tvg-id="MasterChef.us@Brazil" group-title="MFS | Séries | Variedades" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FlOuySbz.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",MasterChef
+https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="MTV Are you the One?" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f6108d8cc331900075e98e4%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Are you the One?
+https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="MTV Com o Ex" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F61a528267e1b8b0007357920%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Com o Ex
+https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="MTV Dating" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6851bb3426beced4f2f67ee6%2FcolorLogoPNG_1750686926779.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Dating
+https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Seder-Masochism (2018)" tvg-logo="https://archive.org/services/img/sedermasochism" group-title="MFS | Filmes | Animação" tvg-type="movies",Seder-Masochism (2018)
+https://archive.org/download/sedermasochism/Seder-Masochism%20final%2005-18-18.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Nasty Old People (2009)" tvg-logo="https://archive.org/services/img/nasty-old-people" group-title="MFS | Filmes | Drama" tvg-type="movies",Nasty Old People (2009)
+https://archive.org/download/nasty-old-people/Nasty%20Old%20People.ia.mp4#/movie/filme.mp4
