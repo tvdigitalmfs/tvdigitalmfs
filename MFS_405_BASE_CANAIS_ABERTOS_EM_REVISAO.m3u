@@ -11,7 +11,7 @@ https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a7
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordTVSaoPaulo.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",RecordTV Sao Paulo
 https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" type="live",Rede
+#EXTINF:-1 tvg-id="RedeBrasil" group-title="MFS | Canais Abertos" tvg-logo="https://i.imgur.com/TXJKwzZ.png" tvg-type="live" type="live",REDE BRASIL
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RedeFamilia.br@SD" tvg-logo="https://i.imgur.com/7KVFCrQ.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",Rede Familia
 http://186.219.52.187/rede_familia/index.m3u8
@@ -559,7 +559,7 @@ https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8#/series/canal.m3u8
 https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="South Park: Coleção Cartman" tvg-id="SouthParkColecaoCartman.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65df71008b24c80008f04281%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",South Park: Coleção Cartman
 https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Crime" tvg-type="tvshows",Crime
+#EXTINF:-1 tvg-name="Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNYPD_Crime_Scene_Tape_001.jpg%2F960px-NYPD_Crime_Scene_Tape_001.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Crime
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864#/series/canal.m3u8
 #EXTINF:-1 tvg-name="NCIS" tvg-id="NCIS.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63eb9fdda995710008991c54%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",NCIS
 https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8#/series/canal.m3u8
@@ -571,9 +571,9 @@ https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8#/series/canal.m3u8
 http://170.83.16.50/LIFETIME/index.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Séries Drama" tvg-id="PlutoTVSeriesDrama.us@BR" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65f060d84e01740008d7421f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Drama
 https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Fam%C3%ADlia" tvg-type="tvshows",Família
+#EXTINF:-1 tvg-name="Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa7%2FDFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg%2F960px-DFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Família
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Espanto" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://placehold.co/600x900/101820/FFFFFF/png?text=Espanto" tvg-type="tvshows",Espanto
+#EXTINF:-1 tvg-name="Espanto" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FMore_Fog_Re_Edited_%2528235901799%2529.jpeg%2F960px-More_Fog_Re_Edited_%2528235901799%2529.jpeg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Espanto
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865#/series/canal.m3u8
 #EXTINF:-1 tvg-name="The Walking Dead" tvg-id="" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F678aa104680721c77c506746%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",The Walking Dead
 https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg01822-amcnetworkslatinamericallcfast-thewalkingdeadbyamcbr-lgbr/playlist.m3u8#/series/canal.m3u8
@@ -721,8 +721,6 @@ https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae04
 https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6241-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=15&ads.rtv_channel_id=6241&ads.rtv_channel_name=sci-fi-rakuten-tv_uk&ads.rtv_content_id=6241&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=6334e2c4-0267-469b-ab05-c397799cef46&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=6241&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 tvg-name="AdoroCinema" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/698392af0cca0cc3458666ab/colorLogoPNG_1772734593144.png" tvg-type="live" type="live",AdoroCinema
 https://jmp2.uk/plu-698392af0cca0cc3458666ab.m3u8
-#EXTINF:-1 tvg-name="CINDIE LITE" group-title="MFS | Geral" tvg-type="live" type="live",CINDIE LITE
-https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/b1226ff17e924e59803c486e434e96d4/playlist.m3u8
 #EXTINF:-1 tvg-name="CINEVAULT" group-title="MFS | Geral" tvg-logo="http://img.platform.wurl.dev/channel/691/lg/e11147/LG-400x225_v1.png" tvg-type="live" type="live",CINEVAULT
 https://wurlgameshownetwork.global.transmit.live/hls/68d16f229e868efab9c34b16/v1/gsn_cinevault_80s_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="Film Plus Shorts" group-title="MFS | Geral" tvg-type="live" type="live",Film Plus Shorts
@@ -1059,7 +1057,7 @@ https://771434b66d724be4b46e2f2a97312707.mediatailor.us-west-2.amazonaws.com/v1/
 https://jmp2.uk/plu-6aa9606aaf45eb18db1928c4.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Todo Mundo Odeia o Chris" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6adb6eaf42f9ce5973b8945f%2FcolorLogoPNG_1793742356421.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Todo Mundo Odeia o Chris
 https://jmp2.uk/plu-6adb6eaf42f9ce5973b8945f.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="60 Dias infiltrados na prisão" group-title="MFS | Séries | Crime" tvg-type="tvshows",60 Dias infiltrados na prisão
+#EXTINF:-1 tvg-name="60 Dias infiltrados na prisão" tvg-logo="https://images.weserv.nl/?url=static.tvmaze.com%2Fuploads%2Fimages%2Foriginal_untouched%2F542%2F1356498.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Crime" tvg-type="tvshows",60 Dias infiltrados na prisão
 https://pb-rgoucsi31222d.akamaized.net/60DaysIn.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="A Caçadora de Relíquias" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F67e59a6557487a8b7fe73e23%2FcolorLogoPNG_1745618050777.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",A Caçadora de Relíquias
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8#/series/canal.m3u8
@@ -1071,7 +1069,7 @@ https://jmp2.uk/plu-69fcc8cfb83300b380051794.m3u8#/series/canal.m3u8
 https://linear-796.frequency.stream/dist/lg-us/796/hls/master/playlist.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Court TV" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=img.platform.wurl.dev%2Fchannel%2F1516%2Flg%2F0f59a3%2FLG-400x225_v1.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Court TV
 https://wurllawnewz.global.transmit.live/hls/6a5e973c0087b16677759edb/v1/scripps_courttv_4/lg_us/latest/main/hls/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="CSI New York" group-title="MFS | Séries | Crime" tvg-type="tvshows",CSI New York
+#EXTINF:-1 tvg-name="CSI New York" tvg-logo="https://images.weserv.nl/?url=static.tvmaze.com%2Fuploads%2Fimages%2Foriginal_untouched%2F501%2F1253796.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Crime" tvg-type="tvshows",CSI New York
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6aaff44baba16f4fd4fd83b1/bunnycontent_main.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="CSI: Miami" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63eb9c5351f5d000085e8d7e%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",CSI: Miami
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8#/series/canal.m3u8
@@ -1109,7 +1107,7 @@ https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8#/series/canal.m3u8
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=action%2Cdrama&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=nbcuxenawarriorprincess&ads.content_livestream=0&ads.csid=zeus_uk_nbcuxenawarriorprincess_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=uk&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=7599&ads.rakuten_streaming_id=452b02bc-fd86-48ea-b94f-9a8b66dcd509&ads.rakuten_user_type=visitor&ads.rtv_channel_name=xena-warrior-princess-eng_uk&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883148&ads.xumo_channel_id=88883148&ads.xumo_contentId=3913&ads.xumo_contentName=NBCUUK&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=3913&ads.xumo_providerName=nbc-xena-eng-rakutentv&ads.xumo_streamId=88883148#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Alien Nation by DUST" group-title="MFS | Séries | Ficção" tvg-logo="https://images.weserv.nl/?url=d1biytugnv36sr.cloudfront.net%2Fresize%3Fwidth%3D400%26height%3D225%26url%3Dimages.frequency.com%2Fvideo%2F7425611323337352160%2Fsolid%2Frectangle%2Fw1920_h1080%2Fbaozkm9b3qmn1job9r7j7xow9.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Alien Nation by DUST
 https://linear-888.frequency.stream/dist/lg-us/888/hls/master/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Bionic Woman" group-title="MFS | Séries | Ficção" tvg-type="tvshows",Bionic Woman
+#EXTINF:-1 tvg-name="Bionic Woman" tvg-logo="https://images.weserv.nl/?url=static.tvmaze.com%2Fuploads%2Fimages%2Foriginal_untouched%2F11%2F29899.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Ficção" tvg-type="tvshows",Bionic Woman
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=action%2Csci-fi&ads._fw_content_language=en&ads._fw_content_rating=tv-14&ads._fw_deviceMake&ads._fw_device_model&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent&ads._fw_is_lat=1&ads._ifa_type&ads.amznbrmid&ads.amznregion&ads.amznslots&ads.appName=RakutenTV&ads.app_version&ads.brand_name&ads.caid=nbcubionicwoman&ads.content_livestream=0&ads.csid=zeus_uk_nbcubionicwoman_ssai&ads.extra_eids&ads.gam_correlator&ads.google_ad_manager_nonce&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year&ads.rakuten_env=prod&ads.rakuten_market=uk&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=7600&ads.rakuten_streaming_id=0bf2b5be-8498-47d7-87c0-d0cdfb831991&ads.rakuten_user_type=visitor&ads.rtv_channel_name=bionic-woman-eng_uk&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.xumo_channelId=88883141&ads.xumo_channel_id=88883141&ads.xumo_contentId=3913&ads.xumo_contentName=NBCUUK&ads.xumo_ifa&ads.xumo_ifaType=ppid&ads.xumo_providerId=3913&ads.xumo_providerName=nbc-bionic-woman-eng-rakutentv&ads.xumo_streamId=88883141#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Charmed: Jovens Bruxas" group-title="MFS | Séries | Ficção" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F67f9602ee173fa5664fafae8%2FcolorLogoPNG_1747333127716.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Charmed: Jovens Bruxas
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8#/series/canal.m3u8
@@ -1131,9 +1129,9 @@ https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8#/series/canal.m3u8
 https://amg00658-amg00658c99-lg-us-7506.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-lgus/playlist.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Novelíssima" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6a281d2bd1e6d3ba6b553c7c%2FcolorLogoPNG_1782245265151.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Novelíssima
 https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Reis" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Reis
+#EXTINF:-1 tvg-name="Reis" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F6%2F68%2FLogotipo_de_Reis.jpg%2F960px-Logotipo_de_Reis.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Reis
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Wedo TV Pele Selvagem" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Wedo TV Pele Selvagem
+#EXTINF:-1 tvg-name="Wedo TV Pele Selvagem" tvg-logo="https://images.weserv.nl/?url=cdn-01.watch4.com%2F01%2F1720621000_wedo-amor_white_logo.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Wedo TV Pele Selvagem
 https://amg00735-amg00735c49-samsung-br-8325.playouts.now.amagi.tv/playlist.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Absolute Reality by WE TV" group-title="MFS | Variedades" tvg-logo="https://i.imgur.com/Gtwk8ic.png" tvg-type="live" type="live",Absolute Reality by WE TV
 https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
@@ -1433,3 +1431,275 @@ https://archive.org/download/flash-gordon-1936-serial/13%20Rocketing%20to%20Eart
 https://archive.org/download/tales_of_tomorrow_09_the_crystal_egg/tales_of_tomorrow_9_the_crystal_egg.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Tales of Tomorrow - Frankenstein S01E16" group-title="MFS | Séries | Clássicas" tvg-logo="https://archive.org/services/img/Tales_of_Tomorrow_16_Frankenstein" tvg-type="tvshows",Tales of Tomorrow - Frankenstein S01E16
 https://archive.org/download/Tales_of_Tomorrow_16_Frankenstein/tales_of_tomorrow_16_frankenstein.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Caminandes 1: Llama Drama (2013)" tvg-logo="https://archive.org/services/img/Caminandes1LlamaDrama" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Caminandes 1: Llama Drama (2013)
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Caminandes 2: Gran Dillama (2013)" tvg-logo="https://archive.org/services/img/Caminandes2GranDillama" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Caminandes 2: Gran Dillama (2013)
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Caminandes 3: Llamigos (2016)" tvg-logo="https://archive.org/services/img/CaminandesLlamigos" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Caminandes 3: Llamigos (2016)
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Glass Half (2015)" tvg-logo="https://archive.org/services/img/GlassHalf1080p" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Glass Half (2015)
+https://archive.org/download/GlassHalf1080p/Glass%20Half-1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Coffee Run (2020)" tvg-logo="https://archive.org/services/img/coffee-run" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Coffee Run (2020)
+https://archive.org/download/coffee-run/Coffee%20Run.ia.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Decay (2012)" tvg-logo="https://archive.org/services/img/Decay2012-TheLhcZombieFilmfullFilm" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Decay (2012)
+https://archive.org/download/Decay2012-TheLhcZombieFilmfullFilm/Decay_2012_720p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="El Cosmonauta (2013)" tvg-logo="https://archive.org/services/img/el-cosmonauta-2013" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",El Cosmonauta (2013)
+https://archive.org/download/el-cosmonauta-2013/el-cosmonauta-2013.ia.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="TPB AFK (2013)" tvg-logo="https://archive.org/services/img/TpbAfkThePirateBayAwayFromKeyboard" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",TPB AFK (2013)
+https://archive.org/download/TpbAfkThePirateBayAwayFromKeyboard/TPB.AFK.2013.480p.vp8-SimonKlose.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="The Journeys of Apollo (2014)" tvg-logo="https://archive.org/services/img/nasa_tv-The_Journeys_of_Apollo" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",The Journeys of Apollo (2014)
+https://archive.org/download/nasa_tv-The_Journeys_of_Apollo/The_Journeys_of_Apollo.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Dominion (2018)" tvg-logo="https://archive.org/services/img/dominion-2018_202203" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Dominion (2018)
+https://archive.org/download/dominion-2018_202203/Dominion_2018_1080p.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Pendatang (2023)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PENDATANG_%282023%29_full_movie.webm/500px-PENDATANG_%282023%29_full_movie.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Pendatang (2023)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/PENDATANG_%282023%29_full_movie.webm/PENDATANG_%282023%29_full_movie.webm.1080p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Liway (2018)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Liway_%282018_film%29.webm/500px-Liway_%282018_film%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Liway (2018)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Liway_%282018_film%29.webm/Liway_%282018_film%29.webm.480p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Overwinter (2017)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Overwinter.webm/500px-Overwinter.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Overwinter (2017)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b1/Overwinter.webm/Overwinter.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Sol Levante (2020)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sol_Levante.webm/500px-Sol_Levante.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Sol Levante (2020)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Sol_Levante.webm/Sol_Levante.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Imagine (2020)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lava_Hijzelaar_-_Imagine_%282020%29.webm/500px-Lava_Hijzelaar_-_Imagine_%282020%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Imagine (2020)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Lava_Hijzelaar_-_Imagine_%282020%29.webm/Lava_Hijzelaar_-_Imagine_%282020%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Sound Asleep (2021)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Samuel_Mergenthaler_-_Sound_Asleep_%282021%29.webm/500px-Samuel_Mergenthaler_-_Sound_Asleep_%282021%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Sound Asleep (2021)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/0/02/Samuel_Mergenthaler_-_Sound_Asleep_%282021%29.webm/Samuel_Mergenthaler_-_Sound_Asleep_%282021%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Fossils (2021)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Piti_Yindee_-_Fossils_%282021%29.webm/500px-Piti_Yindee_-_Fossils_%282021%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Fossils (2021)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Piti_Yindee_-_Fossils_%282021%29.webm/Piti_Yindee_-_Fossils_%282021%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="My Moon (2017)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Nikolay_Prodanov_-_My_Moon.webm/500px-Nikolay_Prodanov_-_My_Moon.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",My Moon (2017)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/13/Nikolay_Prodanov_-_My_Moon.webm/Nikolay_Prodanov_-_My_Moon.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Masked (2019)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mirra_Tubiolo_-_Masked_%282019%29.webm/500px-Mirra_Tubiolo_-_Masked_%282019%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Masked (2019)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Mirra_Tubiolo_-_Masked_%282019%29.webm/Mirra_Tubiolo_-_Masked_%282019%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Memories (2019)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Solal_Girardin_-_Memories_%282019%29.webm/500px-Solal_Girardin_-_Memories_%282019%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Memories (2019)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5f/Solal_Girardin_-_Memories_%282019%29.webm/Solal_Girardin_-_Memories_%282019%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Little Hope (2022)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vanda_%C5%A0ellenbergov%C3%A1_-_Little_Hope_%282022%29.webm/500px-Vanda_%C5%A0ellenbergov%C3%A1_-_Little_Hope_%282022%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Little Hope (2022)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Vanda_%C5%A0ellenbergov%C3%A1_-_Little_Hope_%282022%29.webm/Vanda_%C5%A0ellenbergov%C3%A1_-_Little_Hope_%282022%29.webm.1080p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="It's a New Day! (2023)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/N%C3%A1dia_Correia_-_It%27s_a_New_Day%21_%282023%29.webm/500px-N%C3%A1dia_Correia_-_It%27s_a_New_Day%21_%282023%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",It's a New Day! (2023)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/N%C3%A1dia_Correia_-_It%27s_a_New_Day%21_%282023%29.webm/N%C3%A1dia_Correia_-_It%27s_a_New_Day%21_%282023%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Obsolete (2023)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ivonne_Castillo_and_Javier_Hern%C3%A1ndez_-_Obsolete_%282023%29.webm/500px-Ivonne_Castillo_and_Javier_Hern%C3%A1ndez_-_Obsolete_%282023%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Obsolete (2023)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1c/Ivonne_Castillo_and_Javier_Hern%C3%A1ndez_-_Obsolete_%282023%29.webm/Ivonne_Castillo_and_Javier_Hern%C3%A1ndez_-_Obsolete_%282023%29.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Bonanza S01E27 - The Last Trophy" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E27 - The Last Trophy
+https://archive.org/download/Bonanza_pd/Bonanza%20s01e27.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S01E30 - Feet of Clay" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E30 - Feet of Clay
+https://archive.org/download/Bonanza_pd/Bonanza%20s01e30.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S01E31 - Dark Star" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E31 - Dark Star
+https://archive.org/download/Bonanza_pd/Bonanza%20s01e31.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E02 - The Mission" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E02 - The Mission
+https://archive.org/download/Bonanza_pd/BonanzaS02e02.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E03 - Badge Without Honor" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E03 - Badge Without Honor
+https://archive.org/download/Bonanza_pd/BonanzaS02e03.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E04 - The Mill" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E04 - The Mill
+https://archive.org/download/Bonanza_pd/BonanzaS02e04.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E06 - Denver McKee" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E06 - Denver McKee
+https://archive.org/download/Bonanza_pd/BonanzaS02e06.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E07 - Day of Reckoning" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E07 - Day of Reckoning
+https://archive.org/download/Bonanza_pd/BonanzaS02e07.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E08 - The Abduction" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E08 - The Abduction
+https://archive.org/download/Bonanza_pd/BonanzaS02e08.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E09 - Breed of Violence" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E09 - Breed of Violence
+https://archive.org/download/Bonanza_pd/BonanzaS02e09.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E10 - The Last Viking" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E10 - The Last Viking
+https://archive.org/download/Bonanza_pd/BonanzaS02e10.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E11 - The Trail Gang" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E11 - The Trail Gang
+https://archive.org/download/Bonanza_pd/BonanzaS02e11.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Bonanza S02E12 - The Savage" tvg-logo="https://archive.org/services/img/Bonanza_pd" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S02E12 - The Savage
+https://archive.org/download/Bonanza_pd/BonanzaS02e12.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S02E07 - The Open Window" tvg-logo="https://archive.org/services/img/S2E7THEOPENWINDOW_201804" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S02E07 - The Open Window
+https://archive.org/download/S2E7THEOPENWINDOW_201804/S2E7%20-%20THE%20OPEN%20WINDOW.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S03E18 - The Sacred Mushroom" tvg-logo="https://archive.org/services/img/S3E18THESACREDMUSHROOM_201804" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S03E18 - The Sacred Mushroom
+https://archive.org/download/S3E18THESACREDMUSHROOM_201804/S3E18%20-%20THE%20SACRED%20MUSHROOM.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S02E05 - Night of the Kill" tvg-logo="https://archive.org/services/img/S2E5NIGHTOFTHEKILL" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S02E05 - Night of the Kill
+https://archive.org/download/S2E5NIGHTOFTHEKILL/S2E5%20-%20%20NIGHT%20OF%20THE%20KILL.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S01E17 - The Haunted U-Boat" tvg-logo="https://archive.org/services/img/S1E17THEHAUNTEDUBOAT" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S01E17 - The Haunted U-Boat
+https://archive.org/download/S1E17THEHAUNTEDUBOAT/S1E17%20-%20THE%20HAUNTED%20U-BOAT.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S01E20 - Echo" tvg-logo="https://archive.org/services/img/S1E20Echo" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S01E20 - Echo
+https://archive.org/download/S1E20Echo/S1E20%20-%20Echo.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além S01E22 - The Riddle" tvg-logo="https://archive.org/services/img/S1E22THERIDDLE" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S01E22 - The Riddle
+https://archive.org/download/S1E22THERIDDLE/S1E22%20-%20THE%20RIDDLE.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Um Passo Além - The Last Round" tvg-logo="https://archive.org/services/img/OSB-77_The_Last_Round" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além - The Last Round
+https://archive.org/download/OSB-77_The_Last_Round/OSB-77_The_Last_Round.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) S01E05 - Akim the Terrible" tvg-logo="https://archive.org/services/img/FlashGordon-AkimTheTerrible-1954-Ep1x05" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E05 - Akim the Terrible
+https://archive.org/download/FlashGordon-AkimTheTerrible-1954-Ep1x05/FlashGordon105-AkimTheTerrible.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) S01E08 - The Breath of Death" tvg-logo="https://archive.org/services/img/FlashGordon-TheBreathOfDeath-1954-Ep1x08" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E08 - The Breath of Death
+https://archive.org/download/FlashGordon-TheBreathOfDeath-1954-Ep1x08/FlashGordon108-TheBreathOfDeath.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) S01E19 - The Race Against Time" tvg-logo="https://archive.org/services/img/FlashGordon-TheRaceAgainstTime-1955-Ep.1x19" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E19 - The Race Against Time
+https://archive.org/download/FlashGordon-TheRaceAgainstTime-1955-Ep.1x19/FlashGordon119-TheRaceAgainstTime.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) S01E23 - The Water World Menace" tvg-logo="https://archive.org/services/img/flash-gordon-s-01-e-23-the-water-world-mennace" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E23 - The Water World Menace
+https://archive.org/download/flash-gordon-s-01-e-23-the-water-world-mennace/Flash%20Gordon%20-%20S01E23%20-%20The%20Water%20World%20Mennace.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) S01E25 - The Forbidden Experiment" tvg-logo="https://archive.org/services/img/FlashGordon-TheForbiddenExperiment-1955-Ep1x25" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E25 - The Forbidden Experiment
+https://archive.org/download/FlashGordon-TheForbiddenExperiment-1955-Ep1x25/FlashGordon125-TheForbiddenExperiment.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) - The Planet of Death" tvg-logo="https://archive.org/services/img/FlashGordon-ThePlanetOfDeath-1954" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) - The Planet of Death
+https://archive.org/download/FlashGordon-ThePlanetOfDeath-1954/FlashGordon101-ThePlanetOfDeath.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) - The Brain Machine" tvg-logo="https://archive.org/services/img/FlashGordon-TheBrainMachine-1955" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) - The Brain Machine
+https://archive.org/download/FlashGordon-TheBrainMachine-1955/FlashGordon121-TheBrainMachine.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Flash Gordon (1954) - Deadline at Noon" tvg-logo="https://archive.org/services/img/FlashGordon-DeadlineAtNoon-1955" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) - Deadline at Noon
+https://archive.org/download/FlashGordon-DeadlineAtNoon-1955/FlashGordon136-DeadlineAtNoon.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S02E04 - The Big Seventeen" tvg-logo="https://archive.org/services/img/DragnetEpisode18TheBigSeventeenwcommercials" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S02E04 - The Big Seventeen
+https://archive.org/download/DragnetEpisode18TheBigSeventeenwcommercials/dragnet_bigseventeen.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet - The Big Mother" tvg-logo="https://archive.org/services/img/DragnetTheBigMother" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet - The Big Mother
+https://archive.org/download/DragnetTheBigMother/Dragnet-theBigMother.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet - The Big Will" tvg-logo="https://archive.org/services/img/DragnetTheBigWill" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet - The Big Will
+https://archive.org/download/DragnetTheBigWill/Dragnet-theBigWill.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S02E27 - The Big Lease" tvg-logo="https://archive.org/services/img/DragnetTheBigLease" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S02E27 - The Big Lease
+https://archive.org/download/DragnetTheBigLease/Dragnet-theBigLease.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S03E27 - The Big Winchester" tvg-logo="https://archive.org/services/img/DragnetTheBigWinchester" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S03E27 - The Big Winchester
+https://archive.org/download/DragnetTheBigWinchester/Dragnet-theBigWinchester.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S07E28 - The Big War" tvg-logo="https://archive.org/services/img/DragnetTheBigWar" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S07E28 - The Big War
+https://archive.org/download/DragnetTheBigWar/Dragnet-theBigWar.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S02E14 - The Big Hate" tvg-logo="https://archive.org/services/img/DragnetTheBigHate" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S02E14 - The Big Hate
+https://archive.org/download/DragnetTheBigHate/Dragnet-theBigHate.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dragnet S04E02 - The Big Fraud" tvg-logo="https://archive.org/services/img/DragnetTheBigFraud" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S04E02 - The Big Fraud
+https://archive.org/download/DragnetTheBigFraud/Dragnet-theBigFraud.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E20 - Last Chance Farm" tvg-logo="https://archive.org/services/img/PetticoatJunction_678" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E20 - Last Chance Farm
+https://archive.org/download/PetticoatJunction_678/Petticoat_Junction-2-4-64.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dick Tracy - Dick Tracy and the Mole" tvg-logo="https://archive.org/services/img/DickTracyAndTheMole1950" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy - Dick Tracy and the Mole
+https://archive.org/download/DickTracyAndTheMole1950/Dick_Tracy_The_Mole_II_11_15_1950.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E15 - The Dune Roller" tvg-logo="https://archive.org/services/img/tales_of_tomorrow_15_the_dune_roller" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S01E15 - The Dune Roller
+https://archive.org/download/tales_of_tomorrow_15_the_dune_roller/tales_of_tomorrow_15_the_dune_roller.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E35 - The Little Black Bag" tvg-logo="https://archive.org/services/img/talesOfTomorrow-TheLittleBlackBag1952" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S01E35 - The Little Black Bag
+https://archive.org/download/talesOfTomorrow-TheLittleBlackBag1952/ToT_Little_black_bag_05_30_52.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E37 - All the Time in the World" tvg-logo="https://archive.org/services/img/UpdateTalesOfTomorrow-AllTheTimeInTheWorld1952" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S01E37 - All the Time in the World
+https://archive.org/download/UpdateTalesOfTomorrow-AllTheTimeInTheWorld1952/ToT_All_time_in_world_NEW_06_13_52.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S02E06 - Youth on Tap" tvg-logo="https://archive.org/services/img/Tales_of_Tomorrow--Youth_on_Tap" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S02E06 - Youth on Tap
+https://archive.org/download/Tales_of_Tomorrow--Youth_on_Tap/TalesOfTomorrow204_Youth_on_Tap.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S02E40 - The Spider's Web" tvg-logo="https://archive.org/services/img/Tales_of_Tomorrow--The_Spiders_Web" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S02E40 - The Spider's Web
+https://archive.org/download/Tales_of_Tomorrow--The_Spiders_Web/TalesOfTomorrow240_Spiders_Web.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="My Little Margie - A Friend for Roberta" tvg-logo="https://archive.org/services/img/My_Little_Margie--Friend_for_Roberta" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",My Little Margie - A Friend for Roberta
+https://archive.org/download/My_Little_Margie--Friend_for_Roberta/MyLittleMargie101--Friend_for_Roberta.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Life of Riley S01E01 - Tonsils" tvg-logo="https://archive.org/services/img/S1E01-Life_Of_Riley-10_04_49-Tonsils_824" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Life of Riley S01E01 - Tonsils
+https://archive.org/download/S1E01-Life_Of_Riley-10_04_49-Tonsils_824/S1E01-Life_Of_Riley-10_04_49-Tonsils.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Life of Riley S01E02 - Babs and Simon Step Out" tvg-logo="https://archive.org/services/img/S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out_793" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Life of Riley S01E02 - Babs and Simon Step Out
+https://archive.org/download/S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out_793/S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Life of Riley S01E03 - Egbert's Chemistry Set" tvg-logo="https://archive.org/services/img/S1E03-Life_Of_Riley-10_18_1949_-_Egberts_Chemistry_Set" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Life of Riley S01E03 - Egbert's Chemistry Set
+https://archive.org/download/S1E03-Life_Of_Riley-10_18_1949_-_Egberts_Chemistry_Set/S1E03-Life_Of_Riley-10_18_1949-Egberts_Chemistry_Set.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Life of Riley S01E05 - Nervous Breakdown" tvg-logo="https://archive.org/services/img/S1E05-Life_Of_Riley-11_01_1949_-_Nervous_Breakdown" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Life of Riley S01E05 - Nervous Breakdown
+https://archive.org/download/S1E05-Life_Of_Riley-11_01_1949_-_Nervous_Breakdown/S1E05-Life_Of_Riley-11_01_1949-Nervous_Breakdown.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="I Married Joan - Talent Scout" tvg-logo="https://archive.org/services/img/I_Married_Joan" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",I Married Joan - Talent Scout
+https://archive.org/download/I_Married_Joan/I_Married_Joan.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="I Married Joan - Dreams" tvg-logo="https://archive.org/services/img/Dreams_Joan" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",I Married Joan - Dreams
+https://archive.org/download/Dreams_Joan/IMarriedJoan_Dreams.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="I Married Joan - Broken Toe" tvg-logo="https://archive.org/services/img/Joan_Broken_Toe" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",I Married Joan - Broken Toe
+https://archive.org/download/Joan_Broken_Toe/Joan_Broken_Toe.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="I Married Joan - The Jailbird" tvg-logo="https://archive.org/services/img/JailJoan" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",I Married Joan - The Jailbird
+https://archive.org/download/JailJoan/Joan_Jailbird.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Burns and Allen - Kleebob Card Game" tvg-logo="https://archive.org/services/img/Kleebob" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Burns and Allen - Kleebob Card Game
+https://archive.org/download/Kleebob/BurnsAllenKleebob.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Burns and Allen - Beverly Hills Uplift Society" tvg-logo="https://archive.org/services/img/HeyGracieUplift" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Burns and Allen - Beverly Hills Uplift Society
+https://archive.org/download/HeyGracieUplift/GracieUplift.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Burns and Allen - Gracie's Vegetarian Plot" tvg-logo="https://archive.org/services/img/GraciePlot" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Burns and Allen - Gracie's Vegetarian Plot
+https://archive.org/download/GraciePlot/GraciePlot.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Jack Benny Program - 1951-11-04" tvg-logo="https://archive.org/services/img/Jack_Benny_11_04_1951" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Jack Benny Program - 1951-11-04
+https://archive.org/download/Jack_Benny_11_04_1951/JackBennyProgram-2x01.DorothyShay.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Jack Benny Program - 1953-04-19" tvg-logo="https://archive.org/services/img/Jack_Benny_04_19_1953" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Jack Benny Program - 1953-04-19
+https://archive.org/download/Jack_Benny_04_19_1953/JackBennyProgram-3x07.FredAllenShow.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Jack Benny Program - 1953-09-15" tvg-logo="https://archive.org/services/img/Jack_Benny_09_15_1953" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Jack Benny Program - 1953-09-15
+https://archive.org/download/Jack_Benny_09_15_1953/JackBennyProgram-4x01.HonoluluTrip.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Our Miss Brooks - Home Cooked Meal" tvg-logo="https://archive.org/services/img/OurMissBrooks-HomeCookedMeal" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Our Miss Brooks - Home Cooked Meal
+https://archive.org/download/OurMissBrooks-HomeCookedMeal/OurMissBrooks-HomeCookedMeal.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Our Miss Brooks - Madison Mascot" tvg-logo="https://archive.org/services/img/OurMissBrooks-MadisonMascot" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Our Miss Brooks - Madison Mascot
+https://archive.org/download/OurMissBrooks-MadisonMascot/OurMissBrooks-MadisonMascot.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Our Miss Brooks - The Big Jump" tvg-logo="https://archive.org/services/img/OurMissBrooks-TheBigJump" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Our Miss Brooks - The Big Jump
+https://archive.org/download/OurMissBrooks-TheBigJump/OurMissBrooks-TheBigJump.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Topper S01E01 - Topper Meets the Ghosts" tvg-logo="https://archive.org/services/img/topper-s-01-e-01-topper-meets-the-ghosts-1953-10-09" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Topper S01E01 - Topper Meets the Ghosts
+https://archive.org/download/topper-s-01-e-01-topper-meets-the-ghosts-1953-10-09/Topper%20-%20S01E01%20-%20Topper%20Meets%20The%20Ghosts%20%281953-10-09%29.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Topper - Henrietta Sells the House" tvg-logo="https://archive.org/services/img/Topper-HenriettaSellsTheHouse" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Topper - Henrietta Sells the House
+https://archive.org/download/Topper-HenriettaSellsTheHouse/TopperHenriettaSellsTheHouse.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Topper - Decorating" tvg-logo="https://archive.org/services/img/Topper_Decorating" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Topper - Decorating
+https://archive.org/download/Topper_Decorating/1-17_Decorating.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E23 - Andy Discovers America" tvg-logo="https://archive.org/services/img/Andy-Griffith-Show_Andy-Discovers-America" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E23 - Andy Discovers America
+https://archive.org/download/Andy-Griffith-Show_Andy-Discovers-America/AndyGriffithShow_AndyDiscoversAmerica.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show - The Big House" tvg-logo="https://archive.org/services/img/Andy_Griffith_The_Bighouse" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show - The Big House
+https://archive.org/download/Andy_Griffith_The_Bighouse/Bighouse.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",SBT Nacional HD
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Clube HD
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z1uWe7g.png" group-title="MFS | Canais Abertos" tvg-type="live" type="live",TV Vila Real HD
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HZI0ilU.png" group-title="MFS | Variedades" tvg-type="live" type="live",TV Life America HD
+https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="MFS | Notícias" tvg-type="live" type="live",Al Jazeera English HD
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="MFS | Notícias" tvg-type="live" type="live",DW English HD
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="MFS | Notícias" tvg-type="live" type="live",DW Español HD
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="MFS | Notícias" tvg-type="live" type="live",Euronews English HD
+https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4ESi2La.png" group-title="MFS | Notícias" tvg-type="live" type="live",NHK World Premium HD
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="MFS | Notícias" tvg-type="live" type="live",i24NEWS English HD
+https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="MFS | Notícias" tvg-type="live" type="live",ABC News Live HD
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="MFS | Notícias" tvg-type="live" type="live",ABC News Australia HD
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png" group-title="MFS | Notícias" tvg-type="live" type="live",Newsmax TV HD
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mrXMW7H.png" group-title="MFS | Notícias" tvg-type="live" type="live",Newsmax Spanish HD
+https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="MFS | Notícias" tvg-type="live" type="live",WION HD
+http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="MFS | Notícias" tvg-type="live" type="live",Arirang UN HD
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="MFS | Notícias" tvg-type="live" type="live",Africanews English HD
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" group-title="MFS | Notícias" tvg-type="live" type="live",GB News HD
+https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg01076-lightningintern-gbnewsau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/W0Jvi5o.png" group-title="MFS | Notícias" tvg-type="live" type="live",Scripps News HD
+https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/n2u57y3.png" group-title="MFS | Notícias" tvg-type="live" type="live",Rai News 24 HD
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="MFS | Notícias" tvg-type="live" type="live",Estrella News HD
+https://estrella-news-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",BBC Earth US HD
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gJ9eMaG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Curiosity NOW HD
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",NatureTime UK HD
+https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Space Live powered by sen HD
+https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="MFS | Esportes" tvg-type="live" type="live",beIN Sports Xtra HD
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V562tpO.png" group-title="MFS | Esportes" tvg-type="live" type="live",beIN Sports Xtra en Español HD
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="MFS | Esportes" tvg-type="live" type="live",FIFA+ English HD
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="MFS | Esportes" tvg-type="live" type="live",FIFA+ Women HD
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="MFS | Esportes" tvg-type="live" type="live",Tennis Channel HD
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="MFS | Esportes" tvg-type="live" type="live",CBS Sports Golazo Network HD
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="MFS | Esportes" tvg-type="live" type="live",Fubo Sports Network HD
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="MFS | Esportes" tvg-type="live" type="live",NBC Sports NOW HD
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="MFS | Esportes" tvg-type="live" type="live",SportsGrid HD
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="MFS | Esportes" tvg-type="live" type="live",Stadium HD
+https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="MFS | Esportes" tvg-type="live" type="live",TyC Sports HD
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="MFS | Esportes" tvg-type="live" type="live",FloRacing HD
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lta5Mog.png" group-title="MFS | Esportes" tvg-type="live" type="live",World of Freesports HD
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="We Heard the Bells: The Influenza of 1918 (2010)" tvg-logo="https://archive.org/services/img/gov.hhs.cms.006719" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",We Heard the Bells: The Influenza of 1918 (2010)
+https://archive.org/download/gov.hhs.cms.006719/gov.hhs.cms.006719_512kb.mp4#/movie/filme.mp4
+#EXTINF:-1 tvg-name="The Daily Dweebs (2017)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm/500px-The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",The Daily Dweebs (2017)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm.720p.vp9.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Dream (2021)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hoang_Nguyen_and_Giang_Hoang_-_Dream_%282021%29.webm/500px-Hoang_Nguyen_and_Giang_Hoang_-_Dream_%282021%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Dream (2021)
+https://upload.wikimedia.org/wikipedia/commons/6/64/Hoang_Nguyen_and_Giang_Hoang_-_Dream_%282021%29.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Joy and Heron (2018)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Joy_%26_Heron_-_Animated_CGI_Spot_by_Passion_Pictures.webm/500px-Joy_%26_Heron_-_Animated_CGI_Spot_by_Passion_Pictures.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Joy and Heron (2018)
+https://upload.wikimedia.org/wikipedia/commons/1/1c/Joy_%26_Heron_-_Animated_CGI_Spot_by_Passion_Pictures.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Loop (2022)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jeremy_Rech_-_Loop_%282022%29.webm/500px-Jeremy_Rech_-_Loop_%282022%29.webm.jpg" group-title="MFS | Filmes | Recentes Liberados" tvg-type="movies",Loop (2022)
+https://upload.wikimedia.org/wikipedia/commons/a/af/Jeremy_Rech_-_Loop_%282022%29.webm#/movie/filme.mp4
+#EXTINF:-1 tvg-name="Topper - Uncle Jonathan" tvg-logo="https://archive.org/services/img/Topper--Uncle_Jonathan" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Topper - Uncle Jonathan
+https://archive.org/download/Topper--Uncle_Jonathan/Topper110_Uncle_Jonathan.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E43 - Ice from Space" tvg-logo="https://archive.org/services/img/TalesOfTomorrow-IceFromSpace" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S01E43 - Ice from Space
+https://archive.org/download/TalesOfTomorrow-IceFromSpace/TalesOfTomorrow-IceFromSpace_512kb.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Tales of Tomorrow S02E12 - The Window" tvg-logo="https://archive.org/services/img/TalesOfTomorrow-LostPlanet" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S02E12 - The Window
+https://archive.org/download/TalesOfTomorrow-LostPlanet/TalesOfTomorrow-LostPlanet_512kb.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Make Room for Daddy - Margaret's Birthday" tvg-logo="https://archive.org/services/img/MakeRoomForDaddy-MargaretsBirthday" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Make Room for Daddy - Margaret's Birthday
+https://archive.org/download/MakeRoomForDaddy-MargaretsBirthday/MRFD_512kb.mp4#/series/episodio.mp4
