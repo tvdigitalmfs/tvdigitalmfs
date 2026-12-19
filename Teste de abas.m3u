@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Teste A Filme (1968)" tvg-logo="https://archive.org/services/img/Night.Of.The.Living.Dead_1080p" group-title="MFS | Filmes" tvg-type="movies",Teste A Filme (1968)
+https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_PS3.mp4
+#EXTINF:-1 tvg-name="Teste B Filme (1963)" tvg-logo="https://archive.org/services/img/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie" group-title="MFS | Filmes" tvg-type="movies",Teste B Filme (1963)
+https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4#/movie/teste.mp4
+#EXTINF:-1 tvg-name="Teste C Serie S01E01" group-title="MFS | Séries" tvg-type="tvshows",Teste C Serie S01E01
+https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_PS3.mp4#/series/teste.mp4
