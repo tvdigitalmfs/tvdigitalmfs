@@ -191,8 +191,6 @@ https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
 https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
 #EXTINF:-1 tvg-name="Rakuten Acción" group-title="MFS | Ação" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600004BD_20260707T050928SQUARE.png" tvg-type="live" type="live",Rakuten Acción
 https://jmp2.uk/stvp-ES2600004BD
-#EXTINF:-1 tvg-name="Sony One Hits Acción" group-title="MFS | Ação" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300006QJ_20260707T051040SQUARE.png" tvg-type="live" type="live",Sony One Hits Acción
-https://jmp2.uk/stvp-ES300006QJ
 #EXTINF:-1 tvg-id="PlutoTVFilmesAventura.us@BR" group-title="MFS | Aventura" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Filmes Aventura
 https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
 #EXTINF:-1 tvg-name="AFV with Alfonso Ribeiro" group-title="MFS | Comédia" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100038R9_20261023T223546SQUARE.png" tvg-type="live" type="live",AFV with Alfonso Ribeiro
@@ -213,8 +211,6 @@ https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
 https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
 #EXTINF:-1 tvg-name="Rakuten Comedia" group-title="MFS | Comédia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000700_20241022T051222SQUARE.png" tvg-type="live" type="live",Rakuten Comedia
 https://jmp2.uk/stvp-ES260000700
-#EXTINF:-1 tvg-name="Sony One Hits Comedia" group-title="MFS | Comédia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300007KS_20261201T052804SQUARE.png" tvg-type="live" type="live",Sony One Hits Comedia
-https://jmp2.uk/stvp-ES300007KS
 #EXTINF:-1 tvg-name="ViX Cine Club" group-title="MFS | Comédia" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/017397f76bae510a8a9800c4b94eaa40/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751574192_CineClub_RokuHub_260x147_White.png" tvg-type="live" type="live",ViX Cine Club
 https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineCrime.us@BR" group-title="MFS | Crime" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Cine Crime
@@ -273,8 +269,6 @@ https://jmp2.uk/rok-c7fa77b283b35873aa6f08cf73d75b5f.m3u8
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-name="Mórbido TV" group-title="MFS | Suspense" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a46e0aed15be88afdbc560324da36d60/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1796157343831_LOGO_EFEFEF.png" tvg-type="live" type="live",Mórbido TV
 https://jmp2.uk/rok-a46e0aed15be88afdbc560324da36d60.m3u8
-#EXTINF:-1 tvg-name="Rakuten Thrillers" group-title="MFS | Suspense" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100002WB_20261102T070300SQUARE.png" tvg-type="live" type="live",Rakuten Thrillers
-https://jmp2.uk/stvp-ES4100002WB
 #EXTINF:-1 tvg-name="Runtime Sangre Fría" group-title="MFS | Suspense" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c39d021ed8c95682a82ce6077ac0ab47/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1748485001772_Sangre_Fria_HUD_260x147.png" tvg-type="live" type="live",Runtime Sangre Fría
 https://jmp2.uk/rok-c39d021ed8c95682a82ce6077ac0ab47.m3u8
 #EXTINF:-1 tvg-name="Adrenalina Plus" group-title="MFS | Terror" tvg-logo="" tvg-type="live" type="live",Adrenalina Plus
@@ -393,8 +387,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
 https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Netmovies
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="MFS | Geral" tvg-type="live" type="live",Sony Channel (Brazil)
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="13 Kids" group-title="MFS | Infantil" tvg-logo="https://i.imgur.com/8WJUbSD.png" tvg-type="live" type="live",13 Kids
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 tvg-name="3 Palavrinhas" group-title="MFS | Infantil" tvg-type="live" type="live",3 Palavrinhas
@@ -2853,15 +2845,15 @@ https://archive.org/download/annie-oakley-tv-1954-colorized-s01e05-ambush-canyon
 https://archive.org/download/AnnieOakley-AnnieFindsStrangeTreasure/AnnieOakley-AnnieFindsStrangeTreasure.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Annie Oakley S03E27 - Santa Claus Wears a Gun (1956)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/33/82989.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Annie Oakley S03E27 - Santa Claus Wears a Gun (1956)
 https://archive.org/download/AnnieOakleySanta/annieoakleysanta.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="The Beverly Hillbillies - Meanwhile, Back at the Cabin S01E03" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies - Meanwhile, Back at the Cabin S01E03
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E03 - Meanwhile, Back at the Cabin" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies - Meanwhile,The Beverly Hillbillies S01E03 - Meanwhile, Back at the Cabin
 https://archive.org/download/thebeverlyhillbilliesmeanwhilebackatthecabinhq/The%20Beverly%20Hillbillies%20-%20Meanwhile%2C%20Back%20at%20the%20Cabin%20HQ.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Bonanza - Bitter Water S01E29" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza - Bitter Water S01E29
+#EXTINF:-1 tvg-name="Bonanza S01E29 - Bitter Water" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza S01E29 - Bitter Water
 https://archive.org/download/Bonanza_pd/Bonanza%20s01e29.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Bonanza - Blood on the Land S01E22" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza - Blood on the Land S01E22
+#EXTINF:-1 tvg-name="Bonanza S01E22 - Blood on the Land" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza S01E22 - Blood on the Land
 https://archive.org/download/Bonanza_pd/Bonanza%20s01e22.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Bonanza - The Avenger S01E26" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza - The Avenger S01E26
+#EXTINF:-1 tvg-name="Bonanza S01E26 - The Avenger" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza S01E26 - The Avenger
 https://archive.org/download/Bonanza_pd/Bonanza%20s01e26.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Bonanza - The Stranger S01E24" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza - The Stranger S01E24
+#EXTINF:-1 tvg-name="Bonanza S01E24 - The Stranger" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" tvg-type="tvshows",Bonanza S01E24 - The Stranger
 https://archive.org/download/Bonanza_pd/Bonanza%20s01e24.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Bonanza S01E01 - Episódio Piloto (1959)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/51664.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Bonanza S01E01 - Episódio Piloto (1959)
 https://archive.org/download/BonanzaS01e01ARoseForLotta/Bonanza_s01e01_-_A_Rose_for_Lotta.mp4#/series/episodio.mp4
@@ -3137,19 +3129,19 @@ https://archive.org/download/DecoyTheComeback/Decoy-theComeback.mp4#/series/epis
 https://archive.org/download/DecoytheFirstArrest/Decoy-theFirstArrest-june301958.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Decoy S01E39 - The Lost Ones (1958)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158888.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Decoy S01E39 - The Lost Ones (1958)
 https://archive.org/download/decoy-s-01-e-26-earthbound-satellite/Decoy_S01E39_The%20Lost%20Ones.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dick Tracy - Dick Tracy and BB-Eyes S02E02" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" tvg-type="tvshows",Dick Tracy - Dick Tracy and BB-Eyes S02E02
+#EXTINF:-1 tvg-name="Dick Tracy S02E02 - Dick Tracy and BB-Eyes" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" tvg-type="tvshows",Dick Tracy S02E02 - Dick Tracy and BB-Eyes
 https://archive.org/download/DickTracyAndBb-eyes1951/Dick_Tracy_BB_Eyes_II_09_26_1951.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dick Tracy - Dick Tracy Meets Heels Beels S02E10" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" tvg-type="tvshows",Dick Tracy - Dick Tracy Meets Heels Beels S02E10
+#EXTINF:-1 tvg-name="Dick Tracy S02E10 - Dick Tracy Meets Heels Beels" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" tvg-type="tvshows",Dick Tracy S02E10 - Dick Tracy Meets Heels Beels
 https://archive.org/download/DickTracyMeetsHeelsBeels/dicktracymeetsheelsbeels.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Dick Tracy S01E15 - Dick Tracy and Flat Top (1950)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy S01E15 - Dick Tracy and Flat Top (1950)
 https://archive.org/download/DickTracyAndFlatTop/DickTracyAndFlatTop.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dragnet - The Big Actor S01E02" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet - The Big Actor S01E02
+#EXTINF:-1 tvg-name="Dragnet S01E02 - The Big Actor" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet S01E02 - The Big Actor
 https://archive.org/download/Dragnet1951/Dragnet/Season%201/Dragnet%20%281951%29%20-%20S01E02%20-%20The%20Big%20Actor.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dragnet - The Big Lamp S01E14" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet - The Big Lamp S01E14
+#EXTINF:-1 tvg-name="Dragnet S01E14 - The Big Lamp" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet S01E14 - The Big Lamp
 https://archive.org/download/Dragnet1951/Dragnet/Season%201/Dragnet%20%281951%29%20-%20S01E14%20-%20The%20Big%20Lamp.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dragnet - The Big Phone Call S01E12" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet - The Big Phone Call S01E12
+#EXTINF:-1 tvg-name="Dragnet S01E12 - The Big Phone Call" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet S01E12 - The Big Phone Call
 https://archive.org/download/Dragnet1951/Dragnet/Season%201/Dragnet%20%281951%29%20-%20S01E12%20-%20The%20Big%20Phone%20Call.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Dragnet - The Human Bomb S01E01" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet - The Human Bomb S01E01
+#EXTINF:-1 tvg-name="Dragnet S01E01 - The Human Bomb" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" tvg-type="tvshows",Dragnet S01E01 - The Human Bomb
 https://archive.org/download/Dragnet1951/Dragnet/Season%201/Dragnet%20%281951%29%20-%20S01E01%20-%20The%20Human%20Bomb.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Dragnet S01E05 - The Big Cast (1952)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29790.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dragnet S01E05 - The Big Cast (1952)
 https://archive.org/download/DragnetS01E05TheBigCast/Dragnet%20S01E05%20The%20Big%20Cast%20-%20Watch%20Crime%20Series%20Online.mp4#/series/episodio.mp4
@@ -3275,13 +3267,13 @@ https://archive.org/download/flash-gordon-116-and-135/s01e35%20The%20Earth%27s%2
 https://archive.org/download/flash-gordon-118-and-138/s01e38%20The%20Skyjackers.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Flash Gordon (1954) S01E39 - The Subworld Revenge (1955)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/146/365630.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon (1954) S01E39 - The Subworld Revenge (1955)
 https://archive.org/download/Flash_Gordon_VCD-001/Flash_Gordon_Subworld_Revenge-VCD.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Flash Gordon - Capítulo 10: The Unseen Peril S01E10" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon - Capítulo 10: The Unseen Peril S01E10
+#EXTINF:-1 tvg-name="Flash Gordon S01E10 - Capítulo 10: The Unseen Peril" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon S01E10 - Capítulo 10: The Unseen Peril
 https://archive.org/download/flash-gordon-1936-serial/10%20The%20Unseen%20Peril.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Flash Gordon - Capítulo 13: Rocketing to Earth S01E13" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon - Capítulo 13: Rocketing to Earth S01E13
+#EXTINF:-1 tvg-name="Flash Gordon S01E13 - Capítulo 13: Rocketing to Earth" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon S01E13 - Capítulo 13: Rocketing to Earth
 https://archive.org/download/flash-gordon-1936-serial/13%20Rocketing%20to%20Earth.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Flash Gordon - Capítulo 8: Tournament of Death S01E08" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon - Capítulo 8: Tournament of Death S01E08
+#EXTINF:-1 tvg-name="Flash Gordon S01E08 - Capítulo 8: Tournament of Death" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon S01E08 - Capítulo 8: Tournament of Death
 https://archive.org/download/flash-gordon-1936-serial/08%20Tournament%20of%20Death.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Flash Gordon - Capítulo 9: Fighting the Fire Dragon S01E09" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon - Capítulo 9: Fighting the Fire Dragon S01E09
+#EXTINF:-1 tvg-name="Flash Gordon S01E09 - Capítulo 9: Fighting the Fire Dragon" group-title="MFS | Séries | Clássicas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" tvg-type="tvshows",Flash Gordon S01E09 - Capítulo 9: Fighting the Fire Dragon
 https://archive.org/download/flash-gordon-1936-serial/09%20Fighting%20the%20Fire%20Dragon.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Flash Gordon S01E01 - Capítulo 1 (1940)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/14/Flash_Gordon_%28serial%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Flash Gordon S01E01 - Capítulo 1 (1940)
 https://archive.org/download/flash_gordon_ep1/flash_gordon_chapter_01_512kb.mp4#/series/episodio.mp4
@@ -3635,13 +3627,13 @@ https://archive.org/download/Mr.AndMrs.NorthThePlacidAffair/Mr.AndMrs.North-theP
 https://archive.org/download/Mr.AndMrs.NorthTheSuspected/Mr.AndMrs.North-theSuspected.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Mr. and Mrs. North S02E17 - Mask of Hate (1954)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/100/251649.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Mr. and Mrs. North S02E17 - Mask of Hate (1954)
 https://archive.org/download/Mr.AndMrs.NorthMaskOfHate/Mr.AndMrs.North-maskOfHate.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Petticoat Junction - Bobbie Jo and the Beatnik S01E16" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction - Bobbie Jo and the Beatnik S01E16
+#EXTINF:-1 tvg-name="Petticoat Junction S01E16 - Bobbie Jo and the Beatnik" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction S01E16 - Bobbie Jo and the Beatnik
 https://archive.org/download/PetticoatJunction/Petticoat-Junction-1-7-64.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Petticoat Junction - Herbie Gets Drafted S01E15" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction - Herbie Gets Drafted S01E15
+#EXTINF:-1 tvg-name="Petticoat Junction S01E15 - Herbie Gets Drafted" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction S01E15 - Herbie Gets Drafted
 https://archive.org/download/PJ_Herbie/PJ_HerbieGetsDrafted.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Petticoat Junction - Kate's Recipe for Hot Rhubarb S01E08" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction - Kate's Recipe for Hot Rhubarb S01E08
+#EXTINF:-1 tvg-name="Petticoat Junction S01E08 - Kate's Recipe for Hot Rhubarb" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction S01E08 - Kate's Recipe for Hot Rhubarb
 https://archive.org/download/PetticoatJunction_742/Petticoat_Junction-11-12-63.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Petticoat Junction - Please Buy My Violets S01E06" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction - Please Buy My Violets S01E06
+#EXTINF:-1 tvg-name="Petticoat Junction S01E06 - Please Buy My Violets" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" tvg-type="tvshows",Petticoat Junction S01E06 - Please Buy My Violets
 https://archive.org/download/PetticoatJunction_374/Petticoat-Junction-10-29-63.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Petticoat Junction S01E01 - Spur Line to Shady Rest (1963)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E01 - Spur Line to Shady Rest (1963)
 https://archive.org/download/PJ_Spurline/PJ_SpurLineToShadyRest.mp4#/series/episodio.mp4
@@ -4085,9 +4077,9 @@ https://archive.org/download/tales-of-the-vikings-1959/Tales%20Of%20The%20Viking
 https://archive.org/download/tales-of-the-vikings-1959/Tales%20Of%20The%20Vikings%20-%20The%20weapon.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Tales of the Vikings S01E29 - The Merchants of Venice (1960)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/375/938791.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of the Vikings S01E29 - The Merchants of Venice (1960)
 https://archive.org/download/tales-of-the-vikings-1959/Tales%20Of%20The%20Vikings%20-%20The%20merchants%20of%20Venice.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Tales of Tomorrow - Frankenstein S01E16" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/25/62665.jpg" tvg-type="tvshows",Tales of Tomorrow - Frankenstein S01E16
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E16 - Frankenstein" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/25/62665.jpg" tvg-type="tvshows",Tales of Tomorrow S01E16 - Frankenstein
 https://archive.org/download/Tales_of_Tomorrow_16_Frankenstein/tales_of_tomorrow_16_frankenstein.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Tales of Tomorrow - The Crystal Egg S01E09" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/25/62665.jpg" tvg-type="tvshows",Tales of Tomorrow - The Crystal Egg S01E09
+#EXTINF:-1 tvg-name="Tales of Tomorrow S01E09 - The Crystal Egg" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/25/62665.jpg" tvg-type="tvshows",Tales of Tomorrow S01E09 - The Crystal Egg
 https://archive.org/download/tales_of_tomorrow_09_the_crystal_egg/tales_of_tomorrow_9_the_crystal_egg.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Tales of Tomorrow S01E01 - Verdict from Space (1951)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/25/62665.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Tales of Tomorrow S01E01 - Verdict from Space (1951)
 https://archive.org/download/tales-of-tomorrow-1951-53/Tales%20of%20Tomorrow%20%281951%20-%2053%29/Season%201%20%281951%20-%2052%29/Sn01Ep01%20Verdict%20from%20Space.ia.mp4#/series/episodio.mp4
@@ -4387,9 +4379,9 @@ https://archive.org/download/TheAdventuresOfSirLancelotEp30/The%20Adventures%20o
 https://archive.org/download/AndyGriffith_Opie-SpoiledKid_3D/AG_Opie-Spoiled-Kid_3d.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="The Andy Griffith Show S03E23 - Andy Discovers America" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E23 - Andy Discovers America
 https://archive.org/download/Andy-Griffith-Show_Andy-Discovers-America/AndyGriffithShow_AndyDiscoversAmerica.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="The Beverly Hillbillies - Home for Christmas S01E13" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies - Home for Christmas S01E13
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E13 - Home for Christmas" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies S01E13 - Home for Christmas
 https://archive.org/download/Beverly_Hillbillies_Ep13_Home_For_Christmas/BH13_Home_For_Christmas.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="The Beverly Hillbillies - The Servants S01E07" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies - The Servants S01E07
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E07 - The Servants" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" tvg-type="tvshows",The Beverly Hillbillies S01E07 - The Servants
 https://archive.org/download/Beverly_Hillbillies_Ep07_The_Servants/BH07_The_Servants.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="The Beverly Hillbillies S01E01 - The Clampetts Strike Oil (1962)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E01 - The Clampetts Strike Oil (1962)
 https://archive.org/download/The_Beverly_Hillbillies/The_Clampets_Strike_Oil.mp4#/series/episodio.mp4
@@ -4663,15 +4655,15 @@ https://archive.org/download/topper-s-01-e-19-1954-tv-com-fan-trip-to-lisbon/Top
 https://archive.org/download/Topper--Legacy/Topper--Legacy.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Topper S01E39 - George's Old Flame (1954)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/39/98400.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Topper S01E39 - George's Old Flame (1954)
 https://archive.org/download/TheSmokingGhostsShow/Topper-GeorgesOldFlame1954.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Um Passo Além - Delusion S02E01" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além - Delusion S02E01
+#EXTINF:-1 tvg-name="Um Passo Além S02E01 - Delusion" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além S02E01 - Delusion
 https://archive.org/download/one-step-beyond-season-2/One%20Step%20Beyond%20%20-%20s02e01%20-%20Delusion.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Um Passo Além - Earthquake S02E17" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além - Earthquake S02E17
+#EXTINF:-1 tvg-name="Um Passo Além S02E17 - Earthquake" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além S02E17 - Earthquake
 https://archive.org/download/one-step-beyond-season-2/One%20Step%20Beyond%20-%20s02e17%20-%20Earthquake.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Um Passo Além - Epilogue S01E06" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além - Epilogue S01E06
+#EXTINF:-1 tvg-name="Um Passo Além S01E06 - Epilogue" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além S01E06 - Epilogue
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e06%20-%20Epilogue.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Um Passo Além - Premonition S01E08" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além - Premonition S01E08
+#EXTINF:-1 tvg-name="Um Passo Além S01E08 - Premonition" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além S01E08 - Premonition
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e08%20-%20Premonition.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="Um Passo Além - The Dead Part of the House S01E09" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além - The Dead Part of the House S01E09
+#EXTINF:-1 tvg-name="Um Passo Além S01E09 - The Dead Part of the House" group-title="MFS | Séries | Clássicas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" tvg-type="tvshows",Um Passo Além S01E09 - The Dead Part of the House
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e09%20-%20The%20Dead%20Part%20of%20the%20House.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Um Passo Além S01E01 - The Bride Possessed (1959)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/63/158032.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Um Passo Além S01E01 - The Bride Possessed (1959)
 https://archive.org/download/one-step-beyond-season-1-1959/One%20Step%20Beyond%20-%20s01e01%20-%20The%20Bride%20Possessed.mp4#/series/episodio.mp4
@@ -4857,183 +4849,177 @@ https://archive.org/download/William_Tell--The_Manhunt/WilliamTell_21_Manhunt.mp
 https://archive.org/download/William_Tell--The_Ensign/WilliamTell24_The_Ensign.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="William Tell S01E37 - The Spider (1959)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/74/186088.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",William Tell S01E37 - The Spider (1959)
 https://archive.org/download/William_Tell--The_Spider/WilliamTell37_The_Spider.mp4#/series/episodio.mp4
-#EXTINF:-1 tvg-name="1001 Noites" tvg-id="1001Noites.br@SD" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/65/163729.jpg" group-title="MFS | Séries | Novelas" tvg-type="tvshows",1001 Noites
+#EXTINF:-1 tvg-name="1001 Noites (canal 24h)" tvg-id="1001Noites.br@SD" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/65/163729.jpg" group-title="MFS | Séries | Novelas" tvg-type="tvshows",1001 Noites (canal 24h)
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="A Terra Prometida" tvg-id="BR30002677" tvg-logo="https://images.weserv.nl/?url=tvpnlogopus.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FBR30002677_20250528T010250SQUARE.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",A Terra Prometida
+#EXTINF:-1 tvg-name="A Terra Prometida (canal 24h)" tvg-id="BR30002677" tvg-logo="https://images.weserv.nl/?url=tvpnlogopus.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FBR30002677_20250528T010250SQUARE.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",A Terra Prometida (canal 24h)
 https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Samsung/ATerraPrometida_BR/ATerraPrometida.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Amor de Aluguel" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/28/70548.jpg" tvg-type="tvshows",Amor de Aluguel
+#EXTINF:-1 tvg-name="Amor de Aluguel (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/28/70548.jpg" tvg-type="tvshows",Amor de Aluguel (canal 24h)
 https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Canela Hollywood" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C105ENG%2Fresized_1e53ec6575eb1d3d7b0bc68adc9382b19d79ec52d5c879a8356bebbb8181c279_167a6f2b6b2140f5bab443e1db7cef10lapandilladesanta16x9crisjpg_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Canela Hollywood
+#EXTINF:-1 tvg-name="Canela Hollywood (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C105ENG%2Fresized_1e53ec6575eb1d3d7b0bc68adc9382b19d79ec52d5c879a8356bebbb8181c279_167a6f2b6b2140f5bab443e1db7cef10lapandilladesanta16x9crisjpg_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Canela Hollywood (canal 24h)
 https://amg00658-amg00658c105-lg-us-7334.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-hollywoodymasus-lgus/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Canela Narco-Drama" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C13ENG%2Fresized_987b66c128165d97797bb691874b46280cd2ad673c30900d2c32dc83c3b8a2cc_178dc4cad9276ffa275c31e7febe5a40e2c9433016x9png_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Canela Narco-Drama
+#EXTINF:-1 tvg-name="Canela Narco-Drama (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C13ENG%2Fresized_987b66c128165d97797bb691874b46280cd2ad673c30900d2c32dc83c3b8a2cc_178dc4cad9276ffa275c31e7febe5a40e2c9433016x9png_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Canela Narco-Drama (canal 24h)
 https://amg00658-amg00658c13-lg-us-7400.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-narcodramaltus-lgus/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="CJ ENM K-Novelas en Español" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1700003C6_20261201T052754SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",CJ ENM K-Novelas en Español
+#EXTINF:-1 tvg-name="CJ ENM K-Novelas en Español (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1700003C6_20261201T052754SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",CJ ENM K-Novelas en Español (canal 24h)
 https://jmp2.uk/stvp-ES1700003C6#/series/cj-enm-k-novelas-en-espanol.m3u8
-#EXTINF:-1 tvg-name="Frequence Novelas" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FfEjNAps.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Frequence Novelas
+#EXTINF:-1 tvg-name="Frequence Novelas (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FfEjNAps.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Frequence Novelas (canal 24h)
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8#/series/frequence-novelas.m3u8
-#EXTINF:-1 tvg-name="Grachi" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/412/1031320.jpg" tvg-type="tvshows",Grachi
+#EXTINF:-1 tvg-name="Grachi (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/412/1031320.jpg" tvg-type="tvshows",Grachi (canal 24h)
 https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Malhação Fast" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/59/148028.jpg" tvg-type="tvshows",Malhação Fast
+#EXTINF:-1 tvg-name="Malhação Fast (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/59/148028.jpg" tvg-type="tvshows",Malhação Fast (canal 24h)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Malhacao_Fast_BR/576p-vtt/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Novelas y Dramas" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C99ENG%2Fresized_22f1019d9848e40225e3be02da0da6a2610be379a0648ce79b4e4a1ebec0309a_d8a9188c9c4f479c9ed942b224e941d71m4qvy9pljpg_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Novelas y Dramas
+#EXTINF:-1 tvg-name="Novelas y Dramas (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=d3bd0tgyk368z1.cloudfront.net%2Fresized_images%2FAMG00658C99ENG%2Fresized_22f1019d9848e40225e3be02da0da6a2610be379a0648ce79b4e4a1ebec0309a_d8a9188c9c4f479c9ed942b224e941d71m4qvy9pljpg_400_225.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Novelas y Dramas (canal 24h)
 https://amg00658-amg00658c99-lg-us-7506.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-lgus/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Novelíssima" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6a281d2bd1e6d3ba6b553c7c%2FcolorLogoPNG_1782245265151.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Novelíssima
+#EXTINF:-1 tvg-name="Novelíssima (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6a281d2bd1e6d3ba6b553c7c%2FcolorLogoPNG_1782245265151.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Novelíssima (canal 24h)
 https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Os Dez Mandamentos" tvg-id="OsDezMandamentos" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/53/133839.jpg" tvg-type="tvshows",Os Dez Mandamentos
+#EXTINF:-1 tvg-name="Os Dez Mandamentos (canal 24h)" tvg-id="OsDezMandamentos" group-title="MFS | Séries | Novelas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/53/133839.jpg" tvg-type="tvshows",Os Dez Mandamentos (canal 24h)
 https://cc-38amk5g6kmcpo.akamaized.net/Os_Dez_Mandamentos.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Novelas" tvg-id="PlutoTVNovelas.us@BR" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f512365abe1f50007d3ff56%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Novelas
+#EXTINF:-1 tvg-name="Pluto TV Novelas (canal 24h)" tvg-id="PlutoTVNovelas.us@BR" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f512365abe1f50007d3ff56%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Novelas (canal 24h)
 https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Novelescas" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F691627e4a29a6123e400b3e0%2FcolorLogoPNG_1764878235665.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Pluto TV Séries Novelescas
+#EXTINF:-1 tvg-name="Pluto TV Séries Novelescas (canal 24h)" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F691627e4a29a6123e400b3e0%2FcolorLogoPNG_1764878235665.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Pluto TV Séries Novelescas (canal 24h)
 https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Reis" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F6%2F68%2FLogotipo_de_Reis.jpg%2F960px-Logotipo_de_Reis.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Reis
+#EXTINF:-1 tvg-name="Reis (canal 24h)" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F6%2F68%2FLogotipo_de_Reis.jpg%2F960px-Logotipo_de_Reis.jpg&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Reis (canal 24h)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="RTVE La Moderna" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES33000036Q_20260901T054134SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",RTVE La Moderna
+#EXTINF:-1 tvg-name="RTVE La Moderna (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES33000036Q_20260901T054134SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",RTVE La Moderna (canal 24h)
 https://jmp2.uk/stvp-ES33000036Q#/series/rtve-la-moderna.m3u8
-#EXTINF:-1 tvg-name="RTVE La Promesa" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3300006QL_20261026T043207SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",RTVE La Promesa
+#EXTINF:-1 tvg-name="RTVE La Promesa (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3300006QL_20261026T043207SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",RTVE La Promesa (canal 24h)
 https://jmp2.uk/stvp-ES3300006QL#/series/rtve-la-promesa.m3u8
-#EXTINF:-1 tvg-name="Sony One Emoções" tvg-id="" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=play-lh.googleusercontent.com%2F7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-%3Dw0&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Sony One Emoções
+#EXTINF:-1 tvg-name="Sony One Emoções (canal 24h)" tvg-id="" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=play-lh.googleusercontent.com%2F7DRaDczy1zOuBcLdixMRf_NAxAFq6BuNJ1OQdlmN-nuSWfGYj_phTEpa_PiFqHxMRF_-%3Dw0&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Sony One Emoções (canal 24h)
 https://spt-sonyoneemocoes-1-br.samsung.wurl.tv/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Todo Novelas" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FESBC43000013T_20241106T142336SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Todo Novelas
+#EXTINF:-1 tvg-name="Todo Novelas (canal 24h)" group-title="MFS | Séries | Novelas" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FESBC43000013T_20241106T142336SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Todo Novelas (canal 24h)
 https://jmp2.uk/stvp-ESBC43000013T#/series/todo-novelas.m3u8
-#EXTINF:-1 tvg-name="TVI Ficcao" tvg-id="TVIFiccao.pt@SD" tvg-logo="https://images.weserv.nl/?url=cdn.iol.pt%2Fimg%2Flogostvi%2Fbranco%2Ftvificcao.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",TVI Ficcao
+#EXTINF:-1 tvg-name="TVI Ficcao (canal 24h)" tvg-id="TVIFiccao.pt@SD" tvg-logo="https://images.weserv.nl/?url=cdn.iol.pt%2Fimg%2Flogostvi%2Fbranco%2Ftvificcao.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",TVI Ficcao (canal 24h)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Wedo TV Pele Selvagem" tvg-logo="https://images.weserv.nl/?url=cdn-01.watch4.com%2F01%2F1720621000_wedo-amor_white_logo.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Wedo TV Pele Selvagem
+#EXTINF:-1 tvg-name="Wedo TV Pele Selvagem (canal 24h)" tvg-logo="https://images.weserv.nl/?url=cdn-01.watch4.com%2F01%2F1720621000_wedo-amor_white_logo.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Novelas" tvg-type="tvshows",Wedo TV Pele Selvagem (canal 24h)
 https://amg00735-amg00735c49-samsung-br-8325.playouts.now.amagi.tv/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="60 Dias infiltrados na prisão" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/542/1356498.jpg" group-title="MFS | Séries | Crime" tvg-type="tvshows",60 Dias infiltrados na prisão
+#EXTINF:-1 tvg-name="60 Dias infiltrados na prisão (canal 24h)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/542/1356498.jpg" group-title="MFS | Séries | Crime" tvg-type="tvshows",60 Dias infiltrados na prisão (canal 24h)
 https://pb-rgoucsi31222d.akamaized.net/60DaysIn.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="A Caçadora de Relíquias" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/897755.jpg" tvg-type="tvshows",A Caçadora de Relíquias
+#EXTINF:-1 tvg-name="A Caçadora de Relíquias (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/897755.jpg" tvg-type="tvshows",A Caçadora de Relíquias (canal 24h)
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Acumuladores Obsessivos" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/543/1357907.jpg" tvg-type="tvshows",Acumuladores Obsessivos
+#EXTINF:-1 tvg-name="Acumuladores Obsessivos (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/543/1357907.jpg" tvg-type="tvshows",Acumuladores Obsessivos (canal 24h)
 https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Alerta Cobra" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES45000012U_20251202T002544SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Alerta Cobra
+#EXTINF:-1 tvg-name="Alerta Cobra (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES45000012U_20251202T002544SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Alerta Cobra (canal 24h)
 https://jmp2.uk/stvp-ES45000012U#/series/alerta-cobra.m3u8
-#EXTINF:-1 tvg-name="Archivos Forenses" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.sr.roku.com%2FidType%2Froku-trc%2Fcontext%2Ftrc%2Fid%2Ff668a99498363fe999f54cb097ae4163%2Fhttps%253A%252F%252Fimage.roku.com%252Fbh-uploads%252Fproduction%252FinfoHUDLogo%252F1794005617097_ArchivosForenses_HUDlogo_centered_260x147.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Archivos Forenses
+#EXTINF:-1 tvg-name="Archivos Forenses (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.sr.roku.com%2FidType%2Froku-trc%2Fcontext%2Ftrc%2Fid%2Ff668a99498363fe999f54cb097ae4163%2Fhttps%253A%252F%252Fimage.roku.com%252Fbh-uploads%252Fproduction%252FinfoHUDLogo%252F1794005617097_ArchivosForenses_HUDlogo_centered_260x147.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Archivos Forenses (canal 24h)
 https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Blue Bloods" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/593/1482537.jpg" tvg-type="tvshows",Blue Bloods
+#EXTINF:-1 tvg-name="Blue Bloods (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/593/1482537.jpg" tvg-type="tvshows",Blue Bloods (canal 24h)
 https://jmp2.uk/plu-69fcc8cfb83300b380051794.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNYPD_Crime_Scene_Tape_001.jpg%2F960px-NYPD_Crime_Scene_Tape_001.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Crime
+#EXTINF:-1 tvg-name="Crime (canal 24h)" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNYPD_Crime_Scene_Tape_001.jpg%2F960px-NYPD_Crime_Scene_Tape_001.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Crime (canal 24h)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Crimen - Rakuten TV" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES2600005G9_20241126T043110SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimen - Rakuten TV
+#EXTINF:-1 tvg-name="Crimen - Rakuten TV (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES2600005G9_20241126T043110SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimen - Rakuten TV (canal 24h)
 https://jmp2.uk/stvp-ES2600005G9#/series/crimen-rakuten-tv.m3u8
-#EXTINF:-1 tvg-name="Crimenes Reales" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3300001MC_20241210T052636SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimenes Reales
+#EXTINF:-1 tvg-name="Crimenes Reales (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3300001MC_20241210T052636SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimenes Reales (canal 24h)
 https://jmp2.uk/stvp-ES3300001MC#/series/crimenes-reales.m3u8
-#EXTINF:-1 tvg-name="CSI: Miami" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/501/1254953.jpg" tvg-type="tvshows",CSI: Miami
+#EXTINF:-1 tvg-name="CSI: Miami (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/501/1254953.jpg" tvg-type="tvshows",CSI: Miami (canal 24h)
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Detetives Médicos" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/302/755405.jpg" tvg-type="tvshows",Detetives Médicos
+#EXTINF:-1 tvg-name="Detetives Médicos (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/302/755405.jpg" tvg-type="tvshows",Detetives Médicos (canal 24h)
 https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Mistérios sem Solução" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/21/53051.jpg" tvg-type="tvshows",Mistérios sem Solução
+#EXTINF:-1 tvg-name="Mistérios sem Solução (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/21/53051.jpg" tvg-type="tvshows",Mistérios sem Solução (canal 24h)
 https://jmp2.uk/plu-62b5c5a064163d0007b2efe6.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="NCIS" tvg-id="NCIS.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/644/1611234.jpg" tvg-type="tvshows",NCIS
+#EXTINF:-1 tvg-name="NCIS (canal 24h)" tvg-id="NCIS.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/644/1611234.jpg" tvg-type="tvshows",NCIS (canal 24h)
 https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Numbers" tvg-id="Numbers.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/5/14852.jpg" tvg-type="tvshows",Numbers
+#EXTINF:-1 tvg-name="Numbers (canal 24h)" tvg-id="Numbers.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/5/14852.jpg" tvg-type="tvshows",Numbers (canal 24h)
 https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Os Arquivos do FBI" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/19/49930.jpg" tvg-type="tvshows",Os Arquivos do FBI
+#EXTINF:-1 tvg-name="Os Arquivos do FBI (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/19/49930.jpg" tvg-type="tvshows",Os Arquivos do FBI (canal 24h)
 https://jmp2.uk/plu-620d12a82e8ac50007c269c3.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Criminais" tvg-id="PlutoTVSeriesCriminais.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab5cdc7a760008745008%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Criminais
+#EXTINF:-1 tvg-name="Pluto TV Séries Criminais (canal 24h)" tvg-id="PlutoTVSeriesCriminais.us@BR" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab5cdc7a760008745008%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Criminais (canal 24h)
 https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pronto-socorro: Histórias De Emergência" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/205/513122.jpg" tvg-type="tvshows",Pronto-socorro: Histórias De Emergência
+#EXTINF:-1 tvg-name="Pronto-socorro: Histórias De Emergência (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/205/513122.jpg" tvg-type="tvshows",Pronto-socorro: Histórias De Emergência (canal 24h)
 https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Rookie Blue" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/2/5609.jpg" tvg-type="tvshows",Rookie Blue
+#EXTINF:-1 tvg-name="Rookie Blue (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/2/5609.jpg" tvg-type="tvshows",Rookie Blue (canal 24h)
 https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Sobrevivi" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/87993.jpg" tvg-type="tvshows",Sobrevivi
+#EXTINF:-1 tvg-name="Sobrevivi (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/87993.jpg" tvg-type="tvshows",Sobrevivi (canal 24h)
 https://jmp2.uk/plu-69fca7fadf0b6d462c0a0ac3.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Todo Crimen" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1600004JV_20250819T033248SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Todo Crimen
+#EXTINF:-1 tvg-name="Todo Crimen (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1600004JV_20250819T033248SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Todo Crimen (canal 24h)
 https://jmp2.uk/stvp-ES1600004JV#/series/todo-crimen.m3u8
-#EXTINF:-1 tvg-name="A Feiticeira" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/206/515175.jpg" tvg-type="tvshows",A Feiticeira
+#EXTINF:-1 tvg-name="A Feiticeira (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/206/515175.jpg" tvg-type="tvshows",A Feiticeira (canal 24h)
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Always Funny Videos" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.sr.roku.com%2FidType%2Froku-trc%2Fcontext%2Ftrc%2Fid%2F86c08261fc015a58866210bea63eb8f4%2Fhttps%253A%252F%252Fimage.roku.com%252Fbh-uploads%252Fproduction%252FinfoHUDLogo%252F1723058240057_AF_Logo_EFEFEF_Centered_260x147.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Always Funny Videos
+#EXTINF:-1 tvg-name="Always Funny Videos (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.sr.roku.com%2FidType%2Froku-trc%2Fcontext%2Ftrc%2Fid%2F86c08261fc015a58866210bea63eb8f4%2Fhttps%253A%252F%252Fimage.roku.com%252Fbh-uploads%252Fproduction%252FinfoHUDLogo%252F1723058240057_AF_Logo_EFEFEF_Centered_260x147.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Always Funny Videos (canal 24h)
 https://jmp2.uk/rok-86c08261fc015a58866210bea63eb8f4.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Arnold" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/52416.jpg" tvg-type="tvshows",Arnold
+#EXTINF:-1 tvg-name="Arnold (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/20/52416.jpg" tvg-type="tvshows",Arnold (canal 24h)
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Comedy Central South Park" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/0/935.jpg" tvg-type="tvshows",Comedy Central South Park
+#EXTINF:-1 tvg-name="Comedy Central South Park (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/0/935.jpg" tvg-type="tvshows",Comedy Central South Park (canal 24h)
 https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="FailArmy" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f5141c1605ddf000748eb1b%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",FailArmy
+#EXTINF:-1 tvg-name="FailArmy (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F5f5141c1605ddf000748eb1b%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",FailArmy (canal 24h)
 https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="iCarly" tvg-id="iCarly.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/404/1011740.jpg" tvg-type="tvshows",iCarly
+#EXTINF:-1 tvg-name="iCarly (canal 24h)" tvg-id="iCarly.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/404/1011740.jpg" tvg-type="tvshows",iCarly (canal 24h)
 https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Inspetor Bugiganga" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/495/1239435.jpg" tvg-type="tvshows",Inspetor Bugiganga
+#EXTINF:-1 tvg-name="Inspetor Bugiganga (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/495/1239435.jpg" tvg-type="tvshows",Inspetor Bugiganga (canal 24h)
 https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Just for Laughs Gags" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/899167.jpg" tvg-type="tvshows",Just for Laughs Gags
+#EXTINF:-1 tvg-name="Just for Laughs Gags (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/899167.jpg" tvg-type="tvshows",Just for Laughs Gags (canal 24h)
 https://distributionsjustepourrire-justforlaughsgags-1-br.samsung.wurl.tv/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Mr Bean Animated" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/21/54964.jpg" tvg-type="tvshows",Mr Bean Animated
+#EXTINF:-1 tvg-name="Mr Bean Animated (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/21/54964.jpg" tvg-type="tvshows",Mr Bean Animated (canal 24h)
 https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Banijay/Mr_Bean_BR/Mr_Bean.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Mr Bean Live Action" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg" tvg-type="tvshows",Mr Bean Live Action
+#EXTINF:-1 tvg-name="Mr Bean Live Action (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg" tvg-type="tvshows",Mr Bean Live Action (canal 24h)
 https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/MrBeanLiveAction_BR/MrBeanLiveAction.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Mr. Bean" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg" tvg-type="tvshows",Mr. Bean
+#EXTINF:-1 tvg-name="Mr. Bean (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg" tvg-type="tvshows",Mr. Bean (canal 24h)
 https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="O Rei do Bairro" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/94/235537.jpg" tvg-type="tvshows",O Rei do Bairro
+#EXTINF:-1 tvg-name="O Rei do Bairro (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/94/235537.jpg" tvg-type="tvshows",O Rei do Bairro (canal 24h)
 https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pegadinhas - Just for Laughs" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/899167.jpg" tvg-type="tvshows",Pegadinhas - Just for Laughs
+#EXTINF:-1 tvg-name="Pegadinhas - Just for Laughs (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/359/899167.jpg" tvg-type="tvshows",Pegadinhas - Just for Laughs (canal 24h)
 https://jmp2.uk/plu-67802a22a5d8215f99dcee30.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Comédia" tvg-id="PlutoTVSeriesComedia.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F655e5bc94261ca000810cb17%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Comédia
+#EXTINF:-1 tvg-name="Pluto TV Séries Comédia (canal 24h)" tvg-id="PlutoTVSeriesComedia.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F655e5bc94261ca000810cb17%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Comédia (canal 24h)
 https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Series K COMEDIA ROMÁNTICA" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES200041FT_20261201T052759SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Series K COMEDIA ROMÁNTICA
+#EXTINF:-1 tvg-name="Series K COMEDIA ROMÁNTICA (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES200041FT_20261201T052759SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Series K COMEDIA ROMÁNTICA (canal 24h)
 https://jmp2.uk/stvp-ES200041FT#/series/series-k-comedia-romantica.m3u8
-#EXTINF:-1 tvg-name="Sony One Series Comedia" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES30000145_20260421T123717SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Sony One Series Comedia
-https://jmp2.uk/stvp-ES30000145#/series/sony-one-series-comedia.m3u8
-#EXTINF:-1 tvg-name="South Park: Coleção Cartman" tvg-id="SouthParkColecaoCartman.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/0/935.jpg" tvg-type="tvshows",South Park: Coleção Cartman
+#EXTINF:-1 tvg-name="South Park: Coleção Cartman (canal 24h)" tvg-id="SouthParkColecaoCartman.us@BR" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/0/935.jpg" tvg-type="tvshows",South Park: Coleção Cartman (canal 24h)
 https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="South Park: Coleção Kenny" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65df704366eec8000898e32f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",South Park: Coleção Kenny
+#EXTINF:-1 tvg-name="South Park: Coleção Kenny (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65df704366eec8000898e32f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",South Park: Coleção Kenny (canal 24h)
 https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8#/series/south-park-colecao-kenny.m3u8
-#EXTINF:-1 tvg-name="The Nanny" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/6/17252.jpg" tvg-type="tvshows",The Nanny
+#EXTINF:-1 tvg-name="The Nanny (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/6/17252.jpg" tvg-type="tvshows",The Nanny (canal 24h)
 https://jmp2.uk/plu-6aa9606aaf45eb18db1928c4.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Todo Mundo Odeia o Chris" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/5/14969.jpg" tvg-type="tvshows",Todo Mundo Odeia o Chris
+#EXTINF:-1 tvg-name="Todo Mundo Odeia o Chris (canal 24h)" group-title="MFS | Séries | Comédia" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/5/14969.jpg" tvg-type="tvshows",Todo Mundo Odeia o Chris (canal 24h)
 https://jmp2.uk/plu-6adb6eaf42f9ce5973b8945f.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Cuéntame cómo pasó" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES400002P5_20261124T072646SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Cuéntame cómo pasó
+#EXTINF:-1 tvg-name="Cuéntame cómo pasó (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES400002P5_20261124T072646SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Cuéntame cómo pasó (canal 24h)
 https://jmp2.uk/stvp-ES400002P5#/series/cuentame-como-paso.m3u8
-#EXTINF:-1 tvg-name="Heartland" group-title="MFS | Séries | Drama" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/644/1610561.jpg" tvg-type="tvshows",Heartland
+#EXTINF:-1 tvg-name="Heartland (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/644/1610561.jpg" tvg-type="tvshows",Heartland (canal 24h)
 https://amg00353-amg00353c61-samsung-br-8766.playouts.now.amagi.tv/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Lifetime" tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9c%2FLogo_Lifetime_2020.svg%2F960px-Logo_Lifetime_2020.svg.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Drama" tvg-type="tvshows",Lifetime
-http://170.83.16.50/LIFETIME/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MacGyver" group-title="MFS | Séries | Drama" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/237/592622.jpg" tvg-type="tvshows",MacGyver
+#EXTINF:-1 tvg-name="MacGyver (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/237/592622.jpg" tvg-type="tvshows",MacGyver (canal 24h)
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Drama" tvg-id="PlutoTVSeriesDrama.us@BR" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65f060d84e01740008d7421f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Drama
+#EXTINF:-1 tvg-name="Pluto TV Séries Drama (canal 24h)" tvg-id="PlutoTVSeriesDrama.us@BR" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F65f060d84e01740008d7421f%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Drama (canal 24h)
 https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Series K DRAMA" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES200040YF_20260127T040143SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Series K DRAMA
+#EXTINF:-1 tvg-name="Series K DRAMA (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES200040YF_20260127T040143SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Series K DRAMA (canal 24h)
 https://jmp2.uk/stvp-ES200040YF#/series/series-k-drama.m3u8
-#EXTINF:-1 tvg-name="Séries Família" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69c71615a8ef5d7f33e7322e%2FcolorLogoPNG_1781636161115.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Séries Família
+#EXTINF:-1 tvg-name="Séries Família (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69c71615a8ef5d7f33e7322e%2FcolorLogoPNG_1781636161115.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Séries Família (canal 24h)
 https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Charmed: Jovens Bruxas" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/90/226251.jpg" tvg-type="tvshows",Charmed: Jovens Bruxas
+#EXTINF:-1 tvg-name="Charmed: Jovens Bruxas (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/90/226251.jpg" tvg-type="tvshows",Charmed: Jovens Bruxas (canal 24h)
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Jornada nas Estrelas: Voyager" group-title="MFS | Séries | Ficção" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69162b1ef189e235142b17ab%2FcolorLogoPNG_1766150123044.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Jornada nas Estrelas: Voyager
+#EXTINF:-1 tvg-name="Jornada nas Estrelas: Voyager (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69162b1ef189e235142b17ab%2FcolorLogoPNG_1766150123044.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Jornada nas Estrelas: Voyager (canal 24h)
 https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8#/series/jornada-nas-estrelas-voyager.m3u8
-#EXTINF:-1 tvg-name="Star Trek" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/496/1242166.jpg" tvg-type="tvshows",Star Trek
+#EXTINF:-1 tvg-name="Star Trek (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/496/1242166.jpg" tvg-type="tvshows",Star Trek (canal 24h)
 https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Z Nation" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/170/426759.jpg" tvg-type="tvshows",Z Nation
+#EXTINF:-1 tvg-name="Z Nation (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/170/426759.jpg" tvg-type="tvshows",Z Nation (canal 24h)
 https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Espanto" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FMore_Fog_Re_Edited_%2528235901799%2529.jpeg%2F960px-More_Fog_Re_Edited_%2528235901799%2529.jpeg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Espanto
+#EXTINF:-1 tvg-name="Espanto (canal 24h)" tvg-id="RuntimeEspanto.br" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff3%2FMore_Fog_Re_Edited_%2528235901799%2529.jpeg%2F960px-More_Fog_Re_Edited_%2528235901799%2529.jpeg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Espanto (canal 24h)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Jornada nas Estrelas: A Nova Geração" tvg-id="JornadanasEstrelasANovaGeracao.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/496/1242352.jpg" tvg-type="tvshows",Jornada nas Estrelas: A Nova Geração
+#EXTINF:-1 tvg-name="Jornada nas Estrelas: A Nova Geração (canal 24h)" tvg-id="JornadanasEstrelasANovaGeracao.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/496/1242352.jpg" tvg-type="tvshows",Jornada nas Estrelas: A Nova Geração (canal 24h)
 https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Jornada nas Estrelas: Deep Space Nine" tvg-id="JornadanasEstrelasDeepSpaceNine.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/382/955996.jpg" tvg-type="tvshows",Jornada nas Estrelas: Deep Space Nine
+#EXTINF:-1 tvg-name="Jornada nas Estrelas: Deep Space Nine (canal 24h)" tvg-id="JornadanasEstrelasDeepSpaceNine.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/382/955996.jpg" tvg-type="tvshows",Jornada nas Estrelas: Deep Space Nine (canal 24h)
 https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Sci-Fi" tvg-id="PlutoTVSeriesSciFi.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63d2ba2f60bc8f0008981a0e%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Sci-Fi
+#EXTINF:-1 tvg-name="Pluto TV Séries Sci-Fi (canal 24h)" tvg-id="PlutoTVSeriesSciFi.us@BR" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F63d2ba2f60bc8f0008981a0e%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Sci-Fi (canal 24h)
 https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="The Walking Dead" tvg-id="" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/424/1061900.jpg" tvg-type="tvshows",The Walking Dead
+#EXTINF:-1 tvg-name="The Walking Dead (canal 24h)" tvg-id="" group-title="MFS | Séries | Ficção e Terror" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/424/1061900.jpg" tvg-type="tvshows",The Walking Dead (canal 24h)
 https://amg01822-amc-amg01822c1-lg-br-8375.playouts.now.amagi.tv/playlist/amg01822-amcnetworkslatinamericallcfast-thewalkingdeadbyamcbr-lgbr/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Anime Visión" group-title="MFS | Séries | Anime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES300029LP_20250326T013525SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Anime Visión
+#EXTINF:-1 tvg-name="Anime Visión (canal 24h)" group-title="MFS | Séries | Anime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES300029LP_20250326T013525SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Anime Visión (canal 24h)
 https://jmp2.uk/stvp-ES300029LP#/series/anime-vision.m3u8
-#EXTINF:-1 tvg-name="Anime Visión Classics" group-title="MFS | Séries | Anime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3000288I_20250326T013528SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Anime Visión Classics
+#EXTINF:-1 tvg-name="Anime Visión Classics (canal 24h)" group-title="MFS | Séries | Anime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3000288I_20250326T013528SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Anime Visión Classics (canal 24h)
 https://jmp2.uk/stvp-ES3000288I#/series/anime-vision-classics.m3u8
-#EXTINF:-1 tvg-name="A&E" tvg-id="AELatinAmerica.us@Brazil" tvg-logo="https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdf%2FA%2526E_Network_logo.svg%2F960px-A%2526E_Network_logo.svg.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",A&E
-http://170.83.16.50/AeE/index.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Ice Pilots" group-title="MFS | Séries | Variedades" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES24000028L_20251111T011935SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Ice Pilots
+#EXTINF:-1 tvg-name="Ice Pilots (canal 24h)" group-title="MFS | Séries | Variedades" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES24000028L_20251111T011935SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Ice Pilots (canal 24h)
 https://jmp2.uk/stvp-ES24000028L#/series/canal.m3u8
-#EXTINF:-1 tvg-name="La Fiebre del Jade" group-title="MFS | Séries | Variedades" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1600002QL_20250923T011551SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",La Fiebre del Jade
+#EXTINF:-1 tvg-name="La Fiebre del Jade (canal 24h)" group-title="MFS | Séries | Variedades" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES1600002QL_20250923T011551SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",La Fiebre del Jade (canal 24h)
 https://jmp2.uk/stvp-ES1600002QL#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MasterChef" tvg-id="MasterChef.us@Brazil" group-title="MFS | Séries | Variedades" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/619/1549746.jpg" tvg-type="tvshows",MasterChef
+#EXTINF:-1 tvg-name="MasterChef (canal 24h)" tvg-id="MasterChef.us@Brazil" group-title="MFS | Séries | Variedades" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/619/1549746.jpg" tvg-type="tvshows",MasterChef (canal 24h)
 https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MTV Are you the One?" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235413.jpg" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Are you the One?
+#EXTINF:-1 tvg-name="MTV Are you the One? (canal 24h)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235413.jpg" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Are you the One? (canal 24h)
 https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MTV Com o Ex" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/410/1025124.jpg" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Com o Ex
+#EXTINF:-1 tvg-name="MTV Com o Ex (canal 24h)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/410/1025124.jpg" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Com o Ex (canal 24h)
 https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="MTV Dating" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6851bb3426beced4f2f67ee6%2FcolorLogoPNG_1750686926779.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Dating
+#EXTINF:-1 tvg-name="MTV Dating (canal 24h)" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6851bb3426beced4f2f67ee6%2FcolorLogoPNG_1750686926779.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",MTV Dating (canal 24h)
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="TV Series" tvg-id="TVSeries.br@SD" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FFf5mj0o.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",TV Series
+#EXTINF:-1 tvg-name="TV Series (canal 24h)" tvg-id="TVSeries.br@SD" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FFf5mj0o.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",TV Series (canal 24h)
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa7%2FDFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg%2F960px-DFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Família
+#EXTINF:-1 tvg-name="Família (canal 24h)" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa7%2FDFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg%2F960px-DFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Família (canal 24h)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Pluto TV Séries Ação" tvg-id="PlutoTVSeriesAcao.us@BR" group-title="MFS | Séries | Ação" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab1da51cb80008bfb5f4%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Ação
+#EXTINF:-1 tvg-name="Pluto TV Séries Ação (canal 24h)" tvg-id="PlutoTVSeriesAcao.us@BR" group-title="MFS | Séries | Ação" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab1da51cb80008bfb5f4%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Ação (canal 24h)
 https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="NASA's Artemis II Crew Flies Around the Moon (2026)" group-title="MFS | Filmes | Recentes Liberados" tvg-logo="https://archive.org/services/img/nasa_tv-NASA_s_Artemis_II_Crew_Flies_Around_the_Moon_Official_Broadcast" tvg-type="movies" plot="NASA domínio público (2026, transmissão longa de ~10h). Os quatro astronautas da Artemis II voam ao redor da Lua, mais longe que qualquer humano. Áudio em inglês, legendas EN/ES separadas no item." description="NASA domínio público (2026, transmissão longa de ~10h). Os quatro astronautas da Artemis II voam ao redor da Lua, mais longe que qualquer humano. Áudio em inglês, legendas EN/ES separadas no item.",Artemis II — Tripulação ao Redor da Lua (transmissão oficial) (2026)
 https://archive.org/download/nasa_tv-NASA_s_Artemis_II_Crew_Flies_Around_the_Moon_Official_Broadcast/NASA_s_Artemis_II_Crew_Flies_Around_the_Moon_Official_Broadcast.mp4#/movie/filme.mp4
@@ -5075,3 +5061,383 @@ https://archive.org/download/Trouble_S1_E5/Trouble_S1_E5_540.mp4#/series/episodi
 https://archive.org/download/Trouble_S1_E6/Trouble_S1_E6_540.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="The Roommate Game S01E01 (2015)" group-title="MFS | Séries | Atuais" tvg-logo="https://archive.org/services/img/TheRoommateGameEpisode1" tvg-type="tvshows" plot="Websérie CC BY-NC-SA (25 min). Colegas de quarto competem para ver quem se conhece melhor, num bar. Linguagem adulta, inglês sem legenda PT." description="Websérie CC BY-NC-SA (25 min). Colegas de quarto competem para ver quem se conhece melhor, num bar. Linguagem adulta, inglês sem legenda PT.",The Roommate Game S01E01 (2015)
 https://archive.org/download/TheRoommateGameEpisode1/The%20Roommate%20Game%20-%20Episode%201.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E02 - Cop Killer" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E02 - Cop Killer
+https://archive.org/download/BostonBlackieTvShow_655/Boston_blackie_tTitle1.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E03 - Oil Field Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E03 - Oil Field Murder
+https://archive.org/download/BostonBlackieTvShow_989/Boston_blackie_tTitle5.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E04 - Phone Booth Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E04 - Phone Booth Murder
+https://archive.org/download/BostonBlackieTvShow_696/BostonRussie.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E05 - Blind Beggar" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E05 - Blind Beggar
+https://archive.org/download/BostonBlackieTvShow_599/Boston_blackie_tTitle4.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E07 - Scar Hand" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E07 - Scar Hand
+https://archive.org/download/BostonBlackieTvShow_726/CourtesyOfRussieRoss.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E10 - Gang Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E10 - Gang Murder
+https://archive.org/download/BostonBlackieTvShow_768/BostonBlackie.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E11 - Toy Factory Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E11 - Toy Factory Murder
+https://archive.org/download/BostonBlackieTvShow_167/Bbtv_2Title5.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E14 - Waterfront Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E14 - Waterfront Murder
+https://archive.org/download/BostonBlackieTvShow_764/CourtesyOfRussieRoss3.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E16 - The Devil's Daughters" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E16 - The Devil's Daughters
+https://archive.org/download/BostonBlackieTvShow_884/Bbtv_2Title1.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E18 - Death by Dictation" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E18 - Death by Dictation
+https://archive.org/download/BostonBlackieTvShow_710/CourtesyOfRussieRoss2.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S01E24 - Red Hot Murder" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S01E24 - Red Hot Murder
+https://archive.org/download/BostonBlackieTvShow_229/Boston_blackie_tTitle10.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E05 - Deep Six" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E05 - Deep Six
+https://archive.org/download/BostonBlackieTvShow1952/Boston_blackie_tTitle5.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E06 - Minuet for Murders" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E06 - Minuet for Murders
+https://archive.org/download/BostonBlackieTvShow1952_812/Boston_blackie_tTitle6.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E08 - Queen of Thieves" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E08 - Queen of Thieves
+https://archive.org/download/BostonBlackieTvShow_665/NoGoodQueenOfTheives.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E09 - 101 Blonde" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E09 - 101 Blonde
+https://archive.org/download/BostonBlackieTvShow_838/KTaylor.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E10 - Inside Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E10 - Inside Crime
+https://archive.org/download/BostonBlackieTvShow_77/InsideCrimeWooWoo.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E11 - So Was Goliath" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E11 - So Was Goliath
+https://archive.org/download/BostonBlackieTvShow_796/BOSTON_GOLIATH.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E12 - Death Does a Rhumba" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E12 - Death Does a Rhumba
+https://archive.org/download/BostonBlackieTvShow_843/JERK.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E13 - The Gunman" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E13 - The Gunman
+https://archive.org/download/BostonBlackieTvShow/Boston_blackie_tTitle1.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E15 - Revenge" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E15 - Revenge
+https://archive.org/download/BostonBlackieTvShow_532/CourtesyOfRussieRoss4.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E16 - The Friendly Gesture" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E16 - The Friendly Gesture
+https://archive.org/download/BostonBlackieTvShow_98/BOSTON_BLACKIE_.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E17 - The Heist Job" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E17 - The Heist Job
+https://archive.org/download/BostonBlackieTvShow_718/TheHeistJobYouCrook.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E23 - Hired Hand" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E23 - Hired Hand
+https://archive.org/download/BostonBlackieTvShow_590/babaloochi.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E24 - Shoot the Works" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E24 - Shoot the Works
+https://archive.org/download/BostonBlackieTvShow_614/ShoootTheWoriks_.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Boston Blackie S02E27 - False Face" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/338/847085.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Boston Blackie S02E27 - False Face
+https://archive.org/download/BostonBlackieTvShow_801/TrueOrFalsePuss.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Captain Video S01E01 - Episode 1" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89680.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Captain Video S01E01 - Episode 1
+https://archive.org/download/captain-video-and-his-video-rangers-v01e01/Captain%20Video%20and%20His%20Video%20Rangers%20-%20V01E01.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Captain Video S01E03 - Episode 3" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89680.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Captain Video S01E03 - Episode 3
+https://archive.org/download/captain-video-and-his-video-rangers-episode-3-of-4-mkv/Captain%20Video%20and%20His%20Video%20Rangers%20-%20V01E03.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Captain Video S01E04 - Episode 4" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89680.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Captain Video S01E04 - Episode 4
+https://archive.org/download/captain-video-and-his-video-rangers-episode-4-of-4-mkv/Captain%20Video%20and%20His%20Video%20Rangers%20-%20V01E04.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Cavalcade of America S04E25 - The Major of St. Lo" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/402/1006955.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Cavalcade of America S04E25 - The Major of St. Lo
+https://archive.org/download/CavalcadeOfAmericaTheMajorOfSt.Lo/Cavalcade%20of%20America%20-%20The%20Major%20of%20St.%20Lo.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E01 - The Alien Smuggler Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E01 - The Alien Smuggler Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode1TheAlienSmugglerStory1952PilotEpisode.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E02 - The Submarine Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E02 - The Submarine Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode2TheSubmarineStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E03 - The Displaced Persons Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E03 - The Displaced Persons Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode3DisplacedPersonsStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E04 - The Memory Chain" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E04 - The Memory Chain
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode4TheMemoryChain1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E05 - The Manager Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E05 - The Manager Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode5TheManagerStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E06 - The Key Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E06 - The Key Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode6TheKeyStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E07 - The Bhandara Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E07 - The Bhandara Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode7TheBhandaraStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E08 - The Salami Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E08 - The Salami Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode8TheSalamiStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E09 - The Pat and Mike Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E09 - The Pat and Mike Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode9ThePatAndMikeStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E10 - The Lagoon Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E10 - The Lagoon Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode10TheLagoonStoryApril281952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E11 - The Italian Movie Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E11 - The Italian Movie Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode12TheItalianMovieStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E12 - The Blood-Stained Feather Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E12 - The Blood-Stained Feather Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode13TheBlood-stainedFeatherStory1952Repladed.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E13 - The Burma Temple Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E13 - The Burma Temple Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode14TheBurmaTempleStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E14 - The Sunflower Seed Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E14 - The Sunflower Seed Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode15SunflowerSeedStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E15 - The Caboose Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E15 - The Caboose Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode16TheCabooseStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E16 - The Missing Diplomat Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E16 - The Missing Diplomat Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode17TheMissingDiplomatStory1952Replacment.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E17 - The Briefcase Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E17 - The Briefcase Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode18TheBriefcaseStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E18 - The Civil War Map Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E18 - The Civil War Map Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode19TheCivilWarMapStory1952Replacment.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E19 - The Piece of String Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E19 - The Piece of String Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode20ThePieceOfStringStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E20 - The Iron Banner Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E20 - The Iron Banner Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode21TheIronBannerStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E21 - The Dead General Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E21 - The Dead General Story
+https://archive.org/download/DangerousAssignment1952Ep13-22/DangerousAssignmentEpisode22TheDeadGeneralStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E22 - The Parachute Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E22 - The Parachute Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode23TheParachuteStory1952Replacment.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E23 - The Paris Sewer Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E23 - The Paris Sewer Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode24TheParisSewerStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E24 - The Atomic Mine Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E24 - The Atomic Mine Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode25TheAtomicMineStory1952Replacment.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E25 - The Bodyguard Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E25 - The Bodyguard Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode26TheBodyguardStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E27 - The One Blue Chip Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E27 - The One Blue Chip Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode28TheOneBlueChipStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E28 - The Red Queen Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E28 - The Red Queen Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode29TheRedQueenStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E29 - The Knitting Needle Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E29 - The Knitting Needle Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode30TheKnittingNeedleStory1952replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E30 - The Assassin Ring Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E30 - The Assassin Ring Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode31TheAssassinRingStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E31 - The Decoy Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E31 - The Decoy Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode32TheDecoyStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E32 - Death in the Morgue Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E32 - Death in the Morgue Story
+https://archive.org/download/DangerousAssignment1952Ep23-33/DangerousAssignmentEpisode33TheDeathInTheMorgueStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E33 - The Stolen Letter" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E33 - The Stolen Letter
+https://archive.org/download/DangerousAssignment1952/DangerousAssignmentEpisode34TheStolenLetter1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E34 - The Venetian Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E34 - The Venetian Story
+https://archive.org/download/DangerousAssignment1952/DangerousAssignmentEpisode35TheVenetianStory.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E35 - The Black Hood Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E35 - The Black Hood Story
+https://archive.org/download/DangerousAssignment1952/DangerousAssignmentEpisode36TheBlackHoodStory1952Replaced.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E37 - The Perfect Alibi Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E37 - The Perfect Alibi Story
+https://archive.org/download/DangerousAssignment1952/DangerousAssignmentEpisode39ThePerfectAlibi1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E38 - The Mine Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E38 - The Mine Story
+https://archive.org/download/DangerousAssignment1952Eps1-12/DangerousAssignmentEpisode11TheMineStory.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dangerous Assignment S01E39 - The Havana Microfilm Story" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/455/1138087.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dangerous Assignment S01E39 - The Havana Microfilm Story
+https://archive.org/download/DangerousAssignment1952/DangerousAssignmentEpisode38TheHavanaMicrofilmStory1952.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dick Tracy S01E09 - The Mole, Part 1" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy S01E09 - The Mole, Part 1
+https://archive.org/download/DickTracyAndTheMole1950/Dick_Tracy_The_Mole_I_11_08_1950.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dick Tracy S01E10 - The Mole, Part 2" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy S01E10 - The Mole, Part 2
+https://archive.org/download/DickTracyAndTheMole1950/Dick_Tracy_The_Mole_II_11_15_1950.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dick Tracy S01E16 - Hi-Jack" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy S01E16 - Hi-Jack
+https://archive.org/download/DickTracy-hi-jack/DickTracy-hiJack.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Dick Tracy S02E14 - Shaky's Secret Treasure" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/35/89572.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Dick Tracy S02E14 - Shaky's Secret Treasure
+https://archive.org/download/DickTracyTvShow/DickTracy.ia.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E01 - No Clothes for the Party" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E01 - No Clothes for the Party
+https://archive.org/download/Corliss_7/Corliss_7_1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E02 - Harry, Child Psychiatrist" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E02 - Harry, Child Psychiatrist
+https://archive.org/download/MeetCorlissArcher-harryChildPsychiatrist/HarryChildPsychiatrist1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E04 - Dexter the Director" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E04 - Dexter the Director
+https://archive.org/download/MeetCorlissArcher-DexterTheDirector1954/DexterTheDirector.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E05 - Dexter's Surprise Party" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E05 - Dexter's Surprise Party
+https://archive.org/download/meetCorlissArcher-DextersSurpriseParty/DextersSurpriseParty1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E06 - The Algebra Problem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E06 - The Algebra Problem
+https://archive.org/download/Meet_Corliss_Archer_Algebra/Meet_Corliss_Archer_Algebra.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E07 - Quaranteened" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E07 - Quaranteened
+https://archive.org/download/Meet_Corliss_Archer_6/Corliss_6.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E08 - The Phone Fumble" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E08 - The Phone Fumble
+https://archive.org/download/MeetCorlissArcher-ThePhoneFumble1954/ThePhoneFumble.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E09 - Dexter's Job" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E09 - Dexter's Job
+https://archive.org/download/MeetCorlissArcher-DextersJob1954Sitcom/CorlissArcher1954Job.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E10 - Harry's Cold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E10 - Harry's Cold
+https://archive.org/download/Corliss_11/Corliss_11.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E11 - Dexter the Helper" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E11 - Dexter the Helper
+https://archive.org/download/Corliss_9/Corliss_9.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E12 - The Best Policy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E12 - The Best Policy
+https://archive.org/download/Corliss_8/Corliss_8.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E13 - Harry's Diet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E13 - Harry's Diet
+https://archive.org/download/meetCorlissArcher-HarrysDiet/HarryDiet1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E14 - The Vase That Came for Dinner" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E14 - The Vase That Came for Dinner
+https://archive.org/download/Corliss_Archer_Vase/Meet_Corliss_Archer_Vase.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E15 - Corliss the Cheerleader" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E15 - Corliss the Cheerleader
+https://archive.org/download/Corliss_The_Cheerleader/Corliss_The_Cheerleader.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E16 - The Archers Get a Maid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E16 - The Archers Get a Maid
+https://archive.org/download/MeetCorlissArcher-TheArchersGetAMaid/MeetCorlissMaid.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E18 - Dexter's Masquerade Costume" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E18 - Dexter's Masquerade Costume
+https://archive.org/download/Corliss_10/Corliss_10.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E20 - Male Ego" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E20 - Male Ego
+https://archive.org/download/Corliss_12/Corliss_12.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E21 - Money Matters" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E21 - Money Matters
+https://archive.org/download/meetCorlissArcher-MoneyMatters/MoneyMatters1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E22 - A Party for Corliss" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E22 - A Party for Corliss
+https://archive.org/download/Meet_Corliss_Archer--A_Party_for_Corliss/MeetCorlissArcher122_A_Party_for_Corliss.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E23 - The New Neighbors" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E23 - The New Neighbors
+https://archive.org/download/meetCorlissArcher-TheNewNeighbors/CorlissArchernewneighbors1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E24 - Harry and the Soap Opera Queen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E24 - Harry and the Soap Opera Queen
+https://archive.org/download/meetCorlissArcher-HarryAndTheSoapOperaQueen/SoapOperaQueen1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E25 - A Date for Doris" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E25 - A Date for Doris
+https://archive.org/download/A_Date_For_Doris/A_Date_For_Doris.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E26 - Friends Forever" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E26 - Friends Forever
+https://archive.org/download/Meet_Corliss_Archer_1954/Meet_Corliss_Archer.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E27 - The Boatbuilders" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E27 - The Boatbuilders
+https://archive.org/download/MeetCorlissArcher-TheBoatbuilders1954/MeetCorliss1954Boat.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E28 - Miffy's Overnight Painting" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E28 - Miffy's Overnight Painting
+https://archive.org/download/MeetCorlissArcher-miffysOvernightPainting/CorlissArcherOvernightPainting.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E29 - The Pain in the Neck" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E29 - The Pain in the Neck
+https://archive.org/download/meetCorlissArcher-ThePainInTheNeck/PainInTheNeck1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E30 - President of the Garden Club" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E30 - President of the Garden Club
+https://archive.org/download/meetCorlissArcher-PresidentOfTheGardenClub/PresidentoftheGardenClub1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E31 - Fortune Teller" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E31 - Fortune Teller
+https://archive.org/download/meetCorlissArcher-FortuneTeller/FortuneTeller1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E32 - Harry the Dictator" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E32 - Harry the Dictator
+https://archive.org/download/meetCorlissArcher-HarryTheDictator/HarryTheDictator.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E33 - Harry Gives Advice" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E33 - Harry Gives Advice
+https://archive.org/download/meetCorlissArcher-HarryGivesAdvice/HarryGivesAdvice.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E34 - Dexter and the Car" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E34 - Dexter and the Car
+https://archive.org/download/meetCorlissArcher-DexterAndTheCar/DexterAndTheCar.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E35 - Harry the Photographer" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E35 - Harry the Photographer
+https://archive.org/download/meetCorlissArcher-HarryThePhotographer/HarryThePhotographer.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E36 - Personality Test" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E36 - Personality Test
+https://archive.org/download/meetCorlissArcher-PersonalityTest1955/PersonalityTest1955.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E37 - Janet Goes to College" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E37 - Janet Goes to College
+https://archive.org/download/meetCorlissArcher-JanetGoesToCollege/JanetGoesToCollege.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Meet Corliss Archer S01E39 - Christmas Story" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/Ann_Baker_in_Meet_Corliss_Archer_%28TV_series%29.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Meet Corliss Archer S01E39 - Christmas Story
+https://archive.org/download/MeetCorlissArcher-ChristmasEpisodecirca1954Syndicated/ChristmasStory1954.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E02 - Quick, Hide the Railroad (2)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E02 - Quick, Hide the Railroad (2)
+https://archive.org/download/petticoatjunction_20170809/s01e02.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E03 - The President Who Came to Dinner (1)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E03 - The President Who Came to Dinner (1)
+https://archive.org/download/petticoatjunction_20170809/s01e03.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E04 - Is There a Doctor in the Roundhouse? (2)" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E04 - Is There a Doctor in the Roundhouse? (2)
+https://archive.org/download/petticoatjunction_20170809/s01e04.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E05 - The Courtship of Floyd Smoot" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E05 - The Courtship of Floyd Smoot
+https://archive.org/download/petticoatjunction_20170809/s01e05.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E07 - The Ringer" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E07 - The Ringer
+https://archive.org/download/petticoatjunction_20170809/s01e07.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E09 - The Little Train Robbery" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E09 - The Little Train Robbery
+https://archive.org/download/petticoatjunction_20170809/s01e09.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E10 - Bedloe Strikes Again" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E10 - Bedloe Strikes Again
+https://archive.org/download/petticoatjunction_20170809/s01e10.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E11 - Uncle Joe's Replacement" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E11 - Uncle Joe's Replacement
+https://archive.org/download/petticoatjunction_20170809/s01e11.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E12 - Honeymoon Hotel" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E12 - Honeymoon Hotel
+https://archive.org/download/petticoatjunction_20170809/s01e12.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E14 - Cannonball Christmas" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E14 - Cannonball Christmas
+https://archive.org/download/petticoatjunction_20170809/s01e14.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E17 - My Daughter the Doctor" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E17 - My Daughter the Doctor
+https://archive.org/download/petticoatjunction_20170809/s01e17.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E18 - Hooterville vs. Hollywood" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E18 - Hooterville vs. Hollywood
+https://archive.org/download/petticoatjunction_20170809/s01e18.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E19 - Visit From a Big Star" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E19 - Visit From a Big Star
+https://archive.org/download/petticoatjunction_20170809/s01e19.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Petticoat Junction S01E21 - The Very Old Antique" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/596/1491797.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Petticoat Junction S01E21 - The Very Old Antique
+https://archive.org/download/petticoatjunction_20170809/s01e21.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Private Secretary S04E16 - The Little Caesar of Bleeker Street" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/83/208611.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Private Secretary S04E16 - The Little Caesar of Bleeker Street
+https://archive.org/download/PrivateSecretary-LittleCaesarofBleekerStreet1956/privatesecretary-susie-LittleCaesarofBleekerStreet.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Sergeant Preston of the Yukon S02E07 - King of Herschel Island" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/399/998017.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Sergeant Preston of the Yukon S02E07 - King of Herschel Island
+https://archive.org/download/SergeantPrestonOfTheYukon-KingOfHershelIsland/KingOfHerschelIsland.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E01 - Macao Gold" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E01 - Macao Gold
+https://archive.org/download/TerryAndThePiratesPart1Of2/01TatpMacaoGold.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E02 - The Maitland Affair" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E02 - The Maitland Affair
+https://archive.org/download/TerryAndThePiratesPart2Of2/16TatpMaitlandAffair.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E03 - Diplomatic Passport" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E03 - Diplomatic Passport
+https://archive.org/download/TerryAndThePiratesPart2Of2/10TatpDiplomaticPassport.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E04 - The Green God" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E04 - The Green God
+https://archive.org/download/TerryAndThePiratesPart1Of2/08TatpGreenGod.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E05 - Loaded Dice Affair" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E05 - Loaded Dice Affair
+https://archive.org/download/TerryAndThePiratesPart1Of2/05TatpLoadedDice.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E06 - Chinese Coffin" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E06 - Chinese Coffin
+https://archive.org/download/TerryAndThePiratesPart2Of2/13TatpChineseCoffin.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E07 - Boxer's Rebellion" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E07 - Boxer's Rebellion
+https://archive.org/download/TerryAndThePiratesPart1Of2/06TatpBoxersRebellion.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E08 - Little Mandarin" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E08 - Little Mandarin
+https://archive.org/download/TerryAndThePiratesPart2Of2/11TatpLittleMandrin.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E09 - Co-Pilots" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E09 - Co-Pilots
+https://archive.org/download/TerryAndThePiratesPart1Of2/02TatpCo-pilots.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E10 - Chinese Legacy" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E10 - Chinese Legacy
+https://archive.org/download/TerryAndThePiratesPart1Of2/07TatpChineseLegacy.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E12 - Compound C-3 Theft" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E12 - Compound C-3 Theft
+https://archive.org/download/TerryAndThePiratesPart2Of2/09TatpCompoundC3.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E13 - Extra Cargo" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E13 - Extra Cargo
+https://archive.org/download/TerryAndThePiratesPart2Of2/15TatpExtraCargo.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E14 - Deadly Species" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E14 - Deadly Species
+https://archive.org/download/TerryAndThePiratesPart2Of2/14TatpDeadlySpecies.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E15 - Tea Hee" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E15 - Tea Hee
+https://archive.org/download/TerryAndThePiratesPart1Of2/04TatpTeaHee.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Terry and the Pirates S01E16 - The Randall Affair" tvg-logo="https://archive.org/services/img/terry-and-the-pirates-tv-1953-s01e11-black-market-for-death" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Terry and the Pirates S01E16 - The Randall Affair
+https://archive.org/download/TerryAndThePiratesPart2Of2/12TatpRandallAffair.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E18 - The Loaded Goat" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E18 - The Loaded Goat
+https://archive.org/download/Andy_Griffith_The_Loaded_Goat/Andy_Griffith_The_Loaded_Goat.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E22 - The Great Filling Station Robbery" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E22 - The Great Filling Station Robbery
+https://archive.org/download/Andy_Griffith_The_Robbery/Robbery.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E26 - Andy's English Valet" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E26 - Andy's English Valet
+https://archive.org/download/Andy_Griffith_Andys_English_Valet/VALET.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E28 - The Rivals" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E28 - The Rivals
+https://archive.org/download/Andy_Griffith_Rivals/Rivals.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E29 - A Wife for Andy" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E29 - A Wife for Andy
+https://archive.org/download/Andy_Griffith_A_Wife_for_Andy_Upgraded_ep/Andy_Griffith_A_Wife_for_Andy.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Andy Griffith Show S03E32 - The Big House" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/494/1235133.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Andy Griffith Show S03E32 - The Big House
+https://archive.org/download/Andy_Griffith_The_Bighouse/Bighouse.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E05 - Jed Buys Stock" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E05 - Jed Buys Stock
+https://archive.org/download/Beverly_Hillbillies_Ep05_Jed_Buys_Stock/BH05_Jed_Buys_Stock.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E08 - Jethro Goes to School" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E08 - Jethro Goes to School
+https://archive.org/download/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School/BH08_Jethro_Goes_To_School.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E09 - Elly's First Date" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E09 - Elly's First Date
+https://archive.org/download/Beverly_Hillbillies_Ep09_Ellys_First_Date/BH09_Ellys_First_Date.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E10 - Pygmalion and Elly" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E10 - Pygmalion and Elly
+https://archive.org/download/Beverly_Hillbillies_Ep10_Pygmalion_And_Elly/BH10_Pygmalion_And_Elly.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E11 - Elly Races Jethrine" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E11 - Elly Races Jethrine
+https://archive.org/download/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine/BH11_Elly_Races_Jethrine.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E12 - The Great Feud" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E12 - The Great Feud
+https://archive.org/download/Beverly_Hillbillies_Ep12_The_Great_Feud/BH12_The_Great_Fued.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E14 - No Place Like Home" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E14 - No Place Like Home
+https://archive.org/download/Beverly_Hillbillies_Ep14_No_Place_Like_Home/BH14_No_Place_Like_Home.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E15 - Jed Rescues Pearl" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E15 - Jed Rescues Pearl
+https://archive.org/download/Beverly_Hillbillies_Ep15_Jed_Rescues_Pearl/BH15_Jed_Rescues_Pearl.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E16 - Back to Californy" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E16 - Back to Californy
+https://archive.org/download/Beverly_Hillbillies_Ep16_Back_To_Californy/BH16_Back_To_Californy.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E17 - Jed's Dilemma" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E17 - Jed's Dilemma
+https://archive.org/download/Beverly_Hillbillies_Ep17_Jeds_Dilemma/BH17_Jeds_Dilemma.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E18 - Jed Saves Drysdale's Marriage" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E18 - Jed Saves Drysdale's Marriage
+https://archive.org/download/Beverly_Hillbillies_Ep18_Jed_Saves_Drysdales_Marriage/BH18_Jed_Saves_The_Drysdales_Marriage.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E19 - Elly's Animals" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E19 - Elly's Animals
+https://archive.org/download/Beverly_Hillbillies_Ep19_Ellys_Animals/BH19_Ellys_Animals.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E20 - Jed Throws a Wingding" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E20 - Jed Throws a Wingding
+https://archive.org/download/Beverly_Hillbillies_Ep20_Jed_Throws_A_WingDing/BH20_Jed_Throws_A_WingDing.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E21 - Jed Plays Solomon" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E21 - Jed Plays Solomon
+https://archive.org/download/Beverly_Hillbillies_Ep21_Jed_Plays_Soloman/BH21_Jed_Plays_Solomon.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E22 - Duke Steals a Wife" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E22 - Duke Steals a Wife
+https://archive.org/download/Beverly_Hillbillies_Ep22_Duke_Steals_A_Wife/BH22_Duke_Steals_A_Wife.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E23 - Jed Buys the Freeway" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E23 - Jed Buys the Freeway
+https://archive.org/download/Beverly_Hillbillies_Ep23_Jed_Buys_The_Freeway/BH23_Jed_Buys_The_Freeway.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E24 - Jed Becomes a Banker" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E24 - Jed Becomes a Banker
+https://archive.org/download/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker/BH24_Jed_Becomes_A_Banker.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E25 - The Family Tree" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E25 - The Family Tree
+https://archive.org/download/Beverly_Hillbillies_Ep25_The_Family_Tree/BH25_The_Family_Tree.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E26 - Jed Cuts the Family Tree" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E26 - Jed Cuts the Family Tree
+https://archive.org/download/Beverly_Hillbillies_Ep26_Jed_Cuts_The_Family_Tree/BH26_Jed_Cuts_The_Family_tree.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E27 - Granny's Spring Tonic" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E27 - Granny's Spring Tonic
+https://archive.org/download/bevhill-s01e01-36/s01e27-Grannys_Spring_Tonic.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E28 - Jed Pays His Income Tax" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E28 - Jed Pays His Income Tax
+https://archive.org/download/Beverly_Hillbillies_Ep28_Jed_Pays_His_Income_Tax/BH28_Jed_Pays_His_Income_Tax.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E29 - The Clampetts and the Dodgers" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E29 - The Clampetts and the Dodgers
+https://archive.org/download/Beverly_Hillbillies_Ep29_The_Clampetts_And_The_Dodgers/BH29_The_Clampetts_And_The_Dodgers.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E30 - Duke Becomes a Father" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E30 - Duke Becomes a Father
+https://archive.org/download/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father/BH30_Duke_Becomes_A_Father.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E31 - The Clampetts Entertain" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E31 - The Clampetts Entertain
+https://archive.org/download/Beverly_Hillbillies_Ep31_The_Clampetts_Entertain/BH31_The_Clampetts_Entertain.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E32 - The Clampetts in Court" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E32 - The Clampetts in Court
+https://archive.org/download/bevhill-s01e01-36/s01e32-The-Clampetts-In-Court.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E33 - The Clampetts Get Psychoanalyzed" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E33 - The Clampetts Get Psychoanalyzed
+https://archive.org/download/Beverly_Hillbillies_Ep33_The_Clampetts_Get_Psychoanalyzed/BH33_The_Clampetts_Get_Psychoanalyzed.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E34 - The Psychiatrist Gets Clampetted" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E34 - The Psychiatrist Gets Clampetted
+https://archive.org/download/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted/BH34_The_Psychiatrist_Gets_Clampetted.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E35 - Elly Becomes a Secretary" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E35 - Elly Becomes a Secretary
+https://archive.org/download/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary/BH35_Elly_Becomes_A_Secretary.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S01E36 - Jethro's Friend" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S01E36 - Jethro's Friend
+https://archive.org/download/Beverly_Hillbillies_Ep36_Jethros_Friend/BH36_Jethros_Friend.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E01 - Jed Gets the Misery" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E01 - Jed Gets the Misery
+https://archive.org/download/bevhill-s01e01-36/s02e01_Jed_Gets_The_Misery.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E02 - Hair-Raising Holiday" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E02 - Hair-Raising Holiday
+https://archive.org/download/Beverly_Hillbillies_Ep38_Hair_Raising_Holiday/BH38_Hair-Raising_Holiday.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E03 - Granny's Garden" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E03 - Granny's Garden
+https://archive.org/download/Beverly_Hillbillies_Ep39_Grannys_Garden/BH39_Grannys_Garden.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E04 - Elly Starts to School" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E04 - Elly Starts to School
+https://archive.org/download/bevhill-s01e01-36/s02e04_Elly_Starts_to_School.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E05 - The Clampett Look" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E05 - The Clampett Look
+https://archive.org/download/Beverly_Hillbillies_Ep41_The_Clampett_Look/BH41_The_Clampett_Look.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E06 - Jethro's First Love" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E06 - Jethro's First Love
+https://archive.org/download/Beverly_Hillbillies_Ep42_Jethros_First_Love/Beverly_Hillbillies_Ep42_Jethros_First_Love.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E07 - Chickadee Returns" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E07 - Chickadee Returns
+https://archive.org/download/Beverly_Hillbillies_Ep43_Chickadee_Returns/Beverly_Hillbillies_Ep43_Chickadee_Returns.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E08 - The Clampetts Are Overdrawn" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E08 - The Clampetts Are Overdrawn
+https://archive.org/download/Beverly_Hillbillies_Ep44_The_Clampetts_Are_Overdrawn/BH44_The_Clampetts_Are_Overdrawn.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E09 - The Clampetts Go Hollywood" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E09 - The Clampetts Go Hollywood
+https://archive.org/download/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E10 - Turkey Day" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E10 - Turkey Day
+https://archive.org/download/Beverly_Hillbillies_Ep46_Turkey_Day/BH46_Turkey_Day.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E11 - The Garden Party" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E11 - The Garden Party
+https://archive.org/download/Beverly_Hillbillies_Ep47_The_Garden_Party/Beverly_Hillbillies_Ep47_The_Garden_Party.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E12 - Elly Needs a Maw" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E12 - Elly Needs a Maw
+https://archive.org/download/bevhill-s01e01-36/s02e12-EllyNeedsAMaw.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E13 - The Clampetts Get Culture" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E13 - The Clampetts Get Culture
+https://archive.org/download/Beverly_Hillbillies_Ep49_The_Clampetts_Get_Culture/Beverly_Hillbillies_Ep49_The_Clampetts_Get_Culture.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E14 - Christmas at the Clampetts" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E14 - Christmas at the Clampetts
+https://archive.org/download/Beverly_Hillbillies_Ep50__Christmas_At_The_Clampetts/Beverly_Hillbillies_Ep50__Christmas_At_The_Clampetts.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E15 - A Man for Elly" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E15 - A Man for Elly
+https://archive.org/download/bevhill-s01e01-36/s02e15_A_Man_For_Elly.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E16 - The Giant Jackrabbit" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E16 - The Giant Jackrabbit
+https://archive.org/download/Beverly_Hillbillies_Ep52_The_Giant_JackRabbit/BH52_The_Giant_JackRabbit.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E17 - The Girl from Home" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E17 - The Girl from Home
+https://archive.org/download/Beverly_Hillbillies_Ep53_The_Girl_From_Home/BH53_The_Girl_From_Home.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E18 - Lafe Lingers On" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E18 - Lafe Lingers On
+https://archive.org/download/bevhill-s01e01-36/s02e18_Lafe_Lingers_On.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="The Beverly Hillbillies S02E19 - The Race for Queen" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/11/29898.jpg" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",The Beverly Hillbillies S02E19 - The Race for Queen
+https://archive.org/download/Beverly_Hillbillies_Ep55_The_Race_For_The_Queen/BH55_The_Race_For_Queen.mp4#/series/episodio.mp4
