@@ -143,8 +143,6 @@ https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
 https://stream1.bitred.cl/ntn24/index.m3u8
 #EXTINF:-1 tvg-id="ODiaTV.br@SD" tvg-logo="https://i.imgur.com/1LUbAVP.png" group-title="MFS | Notícias" tvg-type="live" type="live",O Dia
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="MFS | Notícias" tvg-type="live" type="live",Pluto TV Record News
-https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
 #EXTINF:-1 tvg-name="RCN Noticias" group-title="MFS | Notícias" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/a9aae4e62e6fd8e401033cd14ceeaaa2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1744238957605_RCNNoticiaslogoefefef260x147copyJuanMVelasquez.png" tvg-type="live" type="live",RCN Noticias
 https://jmp2.uk/rok-a9aae4e62e6fd8e401033cd14ceeaaa2.m3u8
 #EXTINF:-1 tvg-name="Record News" group-title="MFS | Notícias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg" tvg-type="live" type="live",Record News
@@ -175,7 +173,7 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/57c5007f0b9f
 https://pb-k6qlbl6pc1xqh.akamaized.net/TVTNews.m3u8
 #EXTINF:-1 tvg-id="VEJA+TV" group-title="MFS | Notícias" tvg-logo="https://i.imgur.com/n0pxHo4.png" tvg-type="live" type="live",VEJA+
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="RuntimeAcao.br" group-title="MFS | Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Ação
+#EXTINF:-1 tvg-id="RuntimeAcao.br" group-title="MFS | Ação" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Runtime Ação
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552
 #EXTINF:-1 tvg-name="Ação Total TV" group-title="MFS | Ação" tvg-type="live" type="live",Ação Total TV
 https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/68c7aa01e9e90f4e11dd3dee/bunnycontent_main.m3u8
@@ -197,7 +195,7 @@ https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
 https://jmp2.uk/stvp-US4100038R9
 #EXTINF:-1 tvg-name="Cine Trapalhões" group-title="MFS | Comédia" tvg-logo="https://images.pluto.tv/channels/6a5520365badf45d3088b8d8/colorLogoPNG_1786111209357.png" tvg-type="live" type="live",Cine Trapalhões
 https://jmp2.uk/plu-6a5520365badf45d3088b8d8.m3u8
-#EXTINF:-1 tvg-id="RuntimeComedia.br" group-title="MFS | Comédia" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Comédia
+#EXTINF:-1 tvg-id="RuntimeComedia.br" group-title="MFS | Comédia" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Runtime Comédia
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553
 #EXTINF:-1 tvg-name="Just For Laughs" group-title="MFS | Comédia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700008SK_20241022T051028SQUARE.png" tvg-type="live" type="live",Just For Laughs
 https://jmp2.uk/stvp-ESBC2700008SK
@@ -231,8 +229,6 @@ https://jmp2.uk/stvp-ES700004C8
 https://jmp2.uk/stvp-ES2300005G7
 #EXTINF:-1 tvg-name="Grjingo Filmes de Faroeste" group-title="MFS | Faroeste" tvg-type="live" type="live",Grjingo Filmes de Faroeste
 https://cc-4dvoxbmwicuqr.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-name="Grjngo - Películas Del Oeste" group-title="MFS | Faroeste" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png" tvg-type="live" type="live",Grjngo - Películas Del Oeste
-https://jmp2.uk/stvp-ESBC2700002LO
 #EXTINF:-1 tvg-id="PlutoTVBangBang.us@BR" group-title="MFS | Faroeste" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Bang Bang
 https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
 #EXTINF:-1 tvg-name="Cine Friki" group-title="MFS | Ficção" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD800001RJ_20261110T043451SQUARE.png" tvg-type="live" type="live",Cine Friki
@@ -253,7 +249,7 @@ https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
 #EXTINF:-1 tvg-name="Rakuten Películas Románticas" group-title="MFS | Romance" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600012C9_20241022T050603SQUARE.png" tvg-type="live" type="live",Rakuten Películas Románticas
 https://jmp2.uk/stvp-ES2600012C9
-#EXTINF:-1 tvg-id="RuntimeRomance.br" group-title="MFS | Romance" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Romance
+#EXTINF:-1 tvg-id="RuntimeRomance.br" group-title="MFS | Romance" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Runtime Romance
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866
 #EXTINF:-1 tvg-name="Todo Pasión" group-title="MFS | Romance" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES900002ZD_20250422T103210SQUARE.png" tvg-type="live" type="live",Todo Pasión
 https://jmp2.uk/stvp-ES900002ZD
@@ -339,8 +335,6 @@ https://jmp2.uk/rok-1e2a4ec82eb65f729ad7484337c0bcd4.m3u8
 https://jmp2.uk/stvp-US19000247F
 #EXTINF:-1 tvg-name="MovieSphere by Lionsgate" group-title="MFS | Sucessos" tvg-logo="https://images.pluto.tv/channels/6a4436f8e7884b99f287c7b9/colorLogoPNG_1784227807203.png" tvg-type="live" type="live",MovieSphere by Lionsgate
 https://jmp2.uk/plu-6a4436f8e7884b99f287c7b9.m3u8
-#EXTINF:-1 tvg-name="MyTime Movie Network" group-title="MFS | Sucessos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA2200004G5_20260127T040117SQUARE.png" tvg-type="live" type="live",MyTime Movie Network
-https://jmp2.uk/stvp-ESBA2200004G5
 #EXTINF:-1 tvg-name="New K-Movies" group-title="MFS | Sucessos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png" tvg-type="live" type="live",New K-Movies
 https://jmp2.uk/stvp-ES170000433
 #EXTINF:-1 tvg-name="Planeta de Cine" group-title="MFS | Sucessos" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png" tvg-type="live" type="live",Planeta de Cine
@@ -375,17 +369,17 @@ https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="CineSony.us@SD" group-title="MFS | Geral" tvg-logo="https://i.imgur.com/bZWoDTg.png" tvg-type="live" type="live",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
-#EXTINF:-1 tvg-name="Filmelier Esperança" group-title="MFS | Geral" tvg-type="live" type="live",Filmelier Esperança
+#EXTINF:-1 tvg-name="Filmelier TV Esperança" group-title="MFS | Gospel" tvg-type="live" type="live",Filmelier TV Esperança
 https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SofaDigital/FilmelierEsperanca_BR/FilmelierEsperanca.m3u8
-#EXTINF:-1 tvg-name="Filmelier TV" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" tvg-type="live" type="live",Filmelier TV
+#EXTINF:-1 tvg-name="Filmelier TV" group-title="MFS | Drama" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" tvg-type="live" type="live",Filmelier TV
 https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
-#EXTINF:-1 tvg-name="Filmelier TV Vida Real" group-title="MFS | Geral" tvg-logo="http://d3bd0tgyk368z1.cloudfront.net/feeds/epg/sofa/fmvirl/vidareal_Logo700x200.png" tvg-type="live" type="live",Filmelier TV Vida Real
+#EXTINF:-1 tvg-name="Filmelier TV Vida Real" group-title="MFS | Drama" tvg-logo="http://d3bd0tgyk368z1.cloudfront.net/feeds/epg/sofa/fmvirl/vidareal_Logo700x200.png" tvg-type="live" type="live",Filmelier TV Vida Real
 https://amg00740-sofa-amg00740c16-lg-br-9132.playouts.now.amagi.tv/playlist/amg00740-addigitalinternationalcorp-vidareal-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="Runtime.br" group-title="MFS | Geral" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Geral
+#EXTINF:-1 tvg-id="Runtime.br" group-title="MFS | Sucessos" tvg-logo="https://i.imgur.com/4c7bwSN.png" tvg-type="live" type="live",Runtime TV e Filmes
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153
 #EXTINF:-1 tvg-name="MovieSphere" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/6a281c0302b6c1c00a1fe570/colorLogoPNG_1784227728470.png" tvg-type="live" type="live",MovieSphere
 https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
-#EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" group-title="MFS | Geral" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Netmovies
+#EXTINF:-1 tvg-id="PlutoTVNetmovies.us@BR" group-title="MFS | Família" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Netmovies
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 #EXTINF:-1 tvg-name="13 Kids" group-title="MFS | Infantil" tvg-logo="https://i.imgur.com/8WJUbSD.png" tvg-type="live" type="live",13 Kids
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
@@ -1047,20 +1041,12 @@ https://jmp2.uk/rok-b3c06fdf730b2bc048507d096111d6c5.m3u8
 https://cc-vvkv6xjfc6w5v.akamaized.net/ogc/desi/desi.m3u8
 #EXTINF:-1 tvg-name="DP World Tour" group-title="MFS | Esportes" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/DPWTG/resized_f80889550ef05b274548cd2dc65c004d668a8379f8e44d35745504b88a6db34a_dpwt1920x1080003png_400_225.png" tvg-type="live" type="live",DP World Tour
 https://amg12058-c15studio-amg12058c6-lg-us-5876.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-dpworldtourgolf-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="MFS | Esportes" tvg-type="live" type="live",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="MFS | Esportes" tvg-type="live" type="live",ESPN 4
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="Eurovision Sport" group-title="MFS | Esportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/34605d99-87be-4ed8-a273-2410e0bc1504/Plex_channel_logo_dark.png-02_-_Jean-Jacques_QueraudColor_WHT_TEXTRDX.png" tvg-type="live" type="live",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1121&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=eurovision-sport_uk&ads_rtv_content_id=7783&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=9cc1fbaf-1cc1-40d3-a5d6-87c6d768056b&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-name="F1 Channel" group-title="MFS | Esportes" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/resized_images/FRLA1/resized_55651bdbed563875900f9e6029b34f63fd4aa0d18bb65f112fe191ad8496d52a_1000010457landscapewebjpg_400_225.png" tvg-type="live" type="live",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-formula1tv-lgus/playlist.m3u8
 #EXTINF:-1 tvg-name="FIFA+" group-title="MFS | Esportes" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200008JG_20260714T041029SQUARE.png" tvg-type="live" type="live",FIFA+
 https://jmp2.uk/stvp-CABD1200008JG
-#EXTINF:-1 tvg-name="FIFA+ Espanha" group-title="MFS | Esportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-type="live" type="live",FIFA+ Espanha
-https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-name="FIFA+ Hispanic America" group-title="MFS | Esportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" tvg-type="live" type="live",FIFA+ Hispanic America
-https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="FIFAPlus.uk@Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="MFS | Esportes" tvg-type="live" type="live",FIFA+ Portuguese
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-name="FIFA+ Women" group-title="MFS | Esportes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3800009F0_20251028T010335SQUARE.png" tvg-type="live" type="live",FIFA+ Women
@@ -1175,8 +1161,8 @@ https://jmp2.uk/rok-35633f08c98857cb9e85c91eae17c0d5.m3u8
 https://amg16221-amg16221c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg16221-amg16221c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-name="Woohoo Surf" group-title="MFS | Esportes" tvg-type="live" type="live",Woohoo Surf
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/1edb59fc36da4004ba4452a3e00993b2/playlist.m3u8
-#EXTINF:-1 tvg-name="World Poker Tour" group-title="MFS | Esportes" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" tvg-type="live" type="live",World Poker Tour
-https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
+#EXTINF:-1 tvg-name="World Poker Tour em Português" group-title="MFS | Esportes" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" tvg-type="live" type="live",World Poker Tour em Português
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/WPT/World_Poker_Tour_BR/World_Poker_Tour.m3u8
 #EXTINF:-1 tvg-name="World Surf League 24/7" group-title="MFS | Esportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png" tvg-type="live" type="live",World Surf League 24/7
 https://eed754f7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dvcmxkU3VyZkxlYWd1ZTI0N19ITFM/playlist.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_categories=IAB17&ads.content_genre=sports&ads.content_livestream=0&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_type=web&ads.device_year&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.nonce&ads.os_language&ads.placement=1&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=0&ads.rtv_channel_name=world-surf-league_uk&ads.rtv_content_id=7476&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=15c6569e-9020-49fa-b1c9-4bd775f796d2&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&ads.wurl_channel_id=2202
 #EXTINF:-1 tvg-name="Xsports" group-title="MFS | Esportes" tvg-type="live" type="live",Xsports
@@ -1269,7 +1255,7 @@ https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
 https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Natureza
 https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Policial
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="MFS | Ação" tvg-type="live" type="live",Pluto TV Policial
 https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Pluto TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
@@ -4903,8 +4889,8 @@ https://jmp2.uk/stvp-ES45000012U#/series/alerta-cobra.m3u8
 https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Blue Bloods (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/593/1482537.jpg" tvg-type="tvshows",Blue Bloods (canal 24h)
 https://jmp2.uk/plu-69fcc8cfb83300b380051794.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Crime (canal 24h)" tvg-id="RuntimeCrime.br" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNYPD_Crime_Scene_Tape_001.jpg%2F960px-NYPD_Crime_Scene_Tape_001.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Crime (canal 24h)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Runtime Crime" tvg-id="RuntimeCrime.br" group-title="MFS | Crime" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbe%2FNYPD_Crime_Scene_Tape_001.jpg%2F960px-NYPD_Crime_Scene_Tape_001.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="live" type="live",Runtime Crime
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864
 #EXTINF:-1 tvg-name="Crimen - Rakuten TV (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES2600005G9_20241126T043110SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimen - Rakuten TV (canal 24h)
 https://jmp2.uk/stvp-ES2600005G9#/series/crimen-rakuten-tv.m3u8
 #EXTINF:-1 tvg-name="Crimenes Reales (canal 24h)" group-title="MFS | Séries | Crime" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES3300001MC_20241210T052636SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Crimenes Reales (canal 24h)
@@ -4979,8 +4965,8 @@ https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8#/series/canal.m3u8
 https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Series K DRAMA (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=tvpnlogopeu.samsungcloud.tv%2Fplatform%2Fimage%2Fsourcelogo%2Fvc%2F00%2F02%2F34%2FES200040YF_20260127T040143SQUARE.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Series K DRAMA (canal 24h)
 https://jmp2.uk/stvp-ES200040YF#/series/series-k-drama.m3u8
-#EXTINF:-1 tvg-name="Séries Família (canal 24h)" group-title="MFS | Séries | Drama" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69c71615a8ef5d7f33e7322e%2FcolorLogoPNG_1781636161115.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Séries Família (canal 24h)
-https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Séries Família" group-title="MFS | Família" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69c71615a8ef5d7f33e7322e%2FcolorLogoPNG_1781636161115.png&w=600&h=900&fit=contain&bg=101820" tvg-type="live" type="live",Pluto TV Séries Família
+https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8
 #EXTINF:-1 tvg-name="Charmed: Jovens Bruxas (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://static.tvmaze.com/uploads/images/original_untouched/90/226251.jpg" tvg-type="tvshows",Charmed: Jovens Bruxas (canal 24h)
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="Jornada nas Estrelas: Voyager (canal 24h)" group-title="MFS | Séries | Ficção" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F69162b1ef189e235142b17ab%2FcolorLogoPNG_1766150123044.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows" type="tvshows",Jornada nas Estrelas: Voyager (canal 24h)
@@ -5017,8 +5003,8 @@ https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8#/series/canal.m3u8
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="TV Series (canal 24h)" tvg-id="TVSeries.br@SD" tvg-logo="https://images.weserv.nl/?url=i.imgur.com%2FFf5mj0o.png&w=600&h=900&fit=contain&bg=101820" group-title="MFS | Séries | Variedades" tvg-type="tvshows",TV Series (canal 24h)
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8#/series/canal.m3u8
-#EXTINF:-1 tvg-name="Família (canal 24h)" tvg-id="RuntimeFamilia.br" group-title="MFS | Séries | Família" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa7%2FDFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg%2F960px-DFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Família (canal 24h)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589#/series/canal.m3u8
+#EXTINF:-1 tvg-name="Runtime Família" tvg-id="RuntimeFamilia.br" group-title="MFS | Família" tvg-logo="https://images.weserv.nl/?url=thumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa7%2FDFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg%2F960px-DFC_3896_Families_and_friends_silhouetted_against_a_pastel_sunset_as_they_stroll_and_play_along_a_calm_shoreline.jpg&w=600&h=900&fit=contain&bg=101820" tvg-type="live" type="live",Runtime Família
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589
 #EXTINF:-1 tvg-name="Pluto TV Séries Ação (canal 24h)" tvg-id="PlutoTVSeriesAcao.us@BR" group-title="MFS | Séries | Ação" tvg-logo="https://images.weserv.nl/?url=images.pluto.tv%2Fchannels%2F6474ab1da51cb80008bfb5f4%2FcolorLogoPNG.png&w=600&h=900&fit=contain&bg=101820" tvg-type="tvshows",Pluto TV Séries Ação (canal 24h)
 https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8#/series/canal.m3u8
 #EXTINF:-1 tvg-name="NASA's Artemis II Crew Flies Around the Moon (2026)" group-title="MFS | Filmes | Recentes Liberados" tvg-logo="https://archive.org/services/img/nasa_tv-NASA_s_Artemis_II_Crew_Flies_Around_the_Moon_Official_Broadcast" tvg-type="movies" plot="NASA domínio público (2026, transmissão longa de ~10h). Os quatro astronautas da Artemis II voam ao redor da Lua, mais longe que qualquer humano. Áudio em inglês, legendas EN/ES separadas no item." description="NASA domínio público (2026, transmissão longa de ~10h). Os quatro astronautas da Artemis II voam ao redor da Lua, mais longe que qualquer humano. Áudio em inglês, legendas EN/ES separadas no item.",Artemis II — Tripulação ao Redor da Lua (transmissão oficial) (2026)
@@ -6373,3 +6359,85 @@ https://archive.org/download/waterfront-s-01-e-13-the-rift/Waterfront%20%20%20S0
 https://archive.org/download/waterfront-s-01-e-13-the-rift/Waterfront%20%20%20S02E38%20%20The%20Rival.mp4#/series/episodio.mp4
 #EXTINF:-1 tvg-name="Waterfront S02E39 - Harbor Bound" tvg-logo="https://archive.org/services/img/waterfront-s-01-e-13-the-rift" group-title="MFS | Séries | Clássicas" tvg-type="tvshows",Waterfront S02E39 - Harbor Bound
 https://archive.org/download/waterfront-s-01-e-13-the-rift/Waterfront%20%20%20S02E39%20%20Harbor%20Bound.mp4#/series/episodio.mp4
+#EXTINF:-1 tvg-name="Western Bound" group-title="MFS | Ação" tvg-type="live" type="live",Western Bound
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16614
+#EXTINF:-1 tvg-name="Film Plus TV" group-title="MFS | Ação" tvg-type="live" type="live",Film Plus TV
+https://pb-7dac9juxe0240.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-name="SparkTV Luz & Amor" group-title="MFS | Família" tvg-type="live" type="live",SparkTV Luz & Amor
+https://d25usgadhphvwi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sr15nxkp06uk9/playlist.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Natal em Família" group-title="MFS | Família" tvg-logo="https://images.pluto.tv/channels/6a7cb5950c9f5239c2168f10/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Natal em Família
+https://jmp2.uk/plu-6a7cb5950c9f5239c2168f10.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Espírito de Natal" group-title="MFS | Gospel" tvg-logo="https://images.pluto.tv/channels/6a7cb568611342bebf046a90/colorLogoPNG.png" tvg-type="live" type="live",Pluto TV Espírito de Natal
+https://jmp2.uk/plu-6a7cb568611342bebf046a90.m3u8
+#EXTINF:-1 group-title="MFS | Ação" tvg-type="live" type="live",Film Plus Action
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3454e59a9e684ebfa9efc1a3feb15bb7/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Drama" tvg-type="live" type="live",Film Plus Emotion
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/c2483f88d9b34e3abbea1544f72ddb16/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Família" tvg-type="live" type="live",Film Plus Family
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ad9587541ca94b08aefe8b63f11537fa/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Sucessos" tvg-type="live" type="live",Film Plus Shorts
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fc0d4c63094142a2afe9600b98fda7b2/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Família" tvg-type="live" type="live",Cine Família
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/ebdd098e1daf4002a64bb6e5014cd704/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Terror" tvg-type="live" type="live",Adrenalina Pura TV Halloween
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/61d31f5ea0524ab392ddf5c3ea37d678/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Drama" tvg-type="live" type="live",FilmRise Séries Gratuitas
+https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884541
+#EXTINF:-1 group-title="MFS | Ficção" tvg-type="live" type="live",Andromeda
+https://dotjw4onyd4re.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-tcl/master.m3u8?ads.xumo_channelId=88884607
+#EXTINF:-1 group-title="MFS | Crime" tvg-type="live" type="live",CSI: New York
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/6aaff44baba16f4fd4fd83b1/bunnycontent_main.m3u8
+#EXTINF:-1 group-title="MFS | Romance" tvg-type="live" type="live",Romance Channel
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/3f5318807c544310b8a422251ea1afaa/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Clássicos" tvg-type="live" type="live",Charlie Chaplin Filmes Mudos
+https://amogonetworx-charlie-1-br.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Canal Like+
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=11768
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Curta! Humanidades
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/67e611c326d64d282fb509ae/bunnycontent_main.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Curta! Música & Artes
+https://ffalconnow.api.leiniao.com/media-channel-api/ffalconLive/v1/67e6138226d64d282fb509af/bunnycontent_main.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Fatos Desconhecidos
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/a75bb3eed9b546a49f3978312da537ae/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Negócio Fechado
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Banijay/HardcorePawn_BR/HardcorePawn.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",MasterChef Brasil
+https://amg00627-banijay-amg00627c9-tcl-us-3379.playouts.now.amagi.tv/playlist/amg00627-banijayfast-masterchefbrazil-tclus/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Variedades" tvg-type="live" type="live",Sabor & Arte
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/midRollAndPipAd/b48fa70391de4d3aab95c3bf54b49759/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Infantil" tvg-type="live" type="live",D.P.A. Fast
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/23ccfdf9611b488a833d1ec434656923/playlist.m3u8
+#EXTINF:-1 group-title="MFS | Infantil" tvg-type="live" type="live",Toon Goggles Brasil
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/pipAd/f0b823ee756a475d96c661596195e21e/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png" group-title="MFS | Gospel" tvg-type="live" type="live",Way TV
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
+#EXTINF:-1 tvg-name="Oeste TV" group-title="MFS | Notícias" tvg-type="live" type="live",Oeste TV
+https://cc-ugbqi59nx461h.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-name="CBN" group-title="MFS | Notícias" tvg-type="live" type="live",CBN
+https://ffalconnow-us.api.leiniao.com/media-channel-api/ffalcon/RestreamLive/v1/685e4ad9298d37c2bc151f8c/main.m3u8
+#EXTINF:-1 tvg-name="Podpah TV" group-title="MFS | Variedades" tvg-type="live" type="live",Podpah TV
+https://eb3aa53e.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfUG9kcGFoX0hMUw/master.m3u8
+#EXTINF:-1 tvg-name="Kwai" group-title="MFS | Variedades" tvg-type="live" type="live",Kwai
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=17486
+#EXTINF:-1 tvg-name="Ubisoft TV Brasil" group-title="MFS | Variedades" tvg-type="live" type="live",Ubisoft TV Brasil
+https://ubl-ut-samsung.otteravision.com/ubl/ut/ut.m3u8
+#EXTINF:-1 tvg-name="Tempero de Fim de Ano" group-title="MFS | Variedades" tvg-type="live" type="live",Tempero de Fim de Ano
+https://jmp2.uk/plu-68d193184251718916945fb7.m3u8
+#EXTINF:-1 tvg-name="CazéTV" group-title="MFS | Esportes" tvg-type="live" type="live",CazéTV
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="N Sports" group-title="MFS | Esportes" tvg-type="live" type="live",N Sports
+https://9dddda88.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTlNwb3J0c19ITFM/master.m3u8
+#EXTINF:-1 tvg-name="Fish TV" group-title="MFS | Natureza e Viagem" tvg-type="live" type="live",Fish TV
+https://63aedfd7.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTmV3Y29tRmlzaFRWX0hMUw/master.m3u8
+#EXTINF:-1 tvg-name="TV Gideões" group-title="MFS | Gospel" tvg-type="live" type="live",TV Gideões
+https://tv01.zas.media:1936/gideoes/gideoes/playlist.m3u8
+#EXTINF:-1 tvg-name="Rede Vida" group-title="MFS | Gospel" tvg-type="live" type="live",Rede Vida
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/a7f6ea652c00490db36a50c8a6ef9e7f/playlist.m3u8
+#EXTINF:-1 tvg-name="Xumo Filmes Grátis" group-title="MFS | Sucessos" tvg-type="live" type="live",Xumo Filmes Grátis
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992307&ads.xumo_streamId=99992307
+#EXTINF:-1 tvg-name="Pluto TV Romance de Natal" group-title="MFS | Romance" tvg-type="live" type="live",Pluto TV Romance de Natal
+https://jmp2.uk/plu-6a7cb5b545b3c0d1f72dcca8.m3u8
+#EXTINF:-1 tvg-name="South Park: Coleção Kyle (canal 24h)" group-title="MFS | Séries | Comédia" tvg-type="tvshows" type="tvshows",South Park: Coleção Kyle (canal 24h)
+https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8#/series/south-park-colecao-kyle.m3u8
+#EXTINF:-1 tvg-name="South Park: Coleção Stan (canal 24h)" group-title="MFS | Séries | Comédia" tvg-type="tvshows" type="tvshows",South Park: Coleção Stan (canal 24h)
+https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8#/series/south-park-colecao-stan.m3u8
